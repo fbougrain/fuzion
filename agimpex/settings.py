@@ -164,6 +164,10 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CART_SESSION_ID = 'cart'
 
 
+# Session configuration
+SESSION_ENGINE = 'django.contrib.sessions.backends.signed_cookies'
+SESSION_COOKIE_HTTPONLY = True
+
 LOGIN_REDIRECT_URL = 'website:index'
 LOGOUT_REDIRECT_URL = '/'
 LOGIN_URL = 'login'
