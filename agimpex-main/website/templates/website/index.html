@@ -1,0 +1,676 @@
+{% extends "website/website_base.html" %}
+{% load i18n %}
+{% load static %}
+{% load humanize l10n %}
+
+{% block title %}Agimpex: {% trans "Home" %}{% endblock %}
+{% block style %}
+<link rel="stylesheet" href="{% static 'styles/slick.css' %}">
+<link rel="stylesheet" href="{% static 'styles/hero-slider.css' %}">
+<link rel="stylesheet" href="{% static 'styles/stones-slider.css' %}">
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{% static 'js/slick.min.js' %}"></script>
+
+
+<script>
+jQuery(function ($) {
+
+    // HERO
+    var $hero = $('.hero-slider');
+    if ($hero.length) {
+        $hero.slick({
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            infinite: true,
+            fade: true,
+            speed: 600,
+            autoplay: true,
+            autoplaySpeed: 6500,
+            pauseOnHover: true,
+            arrows: true,
+            dots: true,
+            appendDots: $('.hero-slider-root .hero-slider-dots'),
+            prevArrow: $('.hero-slider-root .hero-slider-arrow--prev'),
+            nextArrow: $('.hero-slider-root .hero-slider-arrow--next')
+        });
+    }
+
+    // NATURAL STONES
+    var $stones = $('.stones-slider');
+    if ($stones.length && $stones.children().length) {
+        $stones.slick({
+            slidesToShow: 5,
+            slidesToScroll: 1,
+            infinite: true,
+            speed: 300,
+            cssEase: 'ease',
+            arrows: true,
+            prevArrow: $('.section-natural-stones-slider .stones-slider-arrow--prev'),
+            nextArrow: $('.section-natural-stones-slider .stones-slider-arrow--next'),
+            responsive: [
+                { breakpoint: 1400, settings: { slidesToShow: 5 } },
+                { breakpoint: 1200, settings: { slidesToShow: 4 } },
+                { breakpoint: 992, settings: { slidesToShow: 3 } },
+                { breakpoint: 640, settings: { slidesToShow: 2 } },
+                { breakpoint: 420, settings: { slidesToShow: 1 } }
+            ]
+        });
+    }
+
+    // ✅ CONSTRUCTION PRODUCTS (FIXED)
+    var $stones2 = $('.stones-slider2');
+    if ($stones2.length && $stones2.children().length) {
+        $stones2.slick({
+            slidesToShow: 5,
+            slidesToScroll: 1,
+            infinite: true,
+            speed: 300,
+            cssEase: 'ease',
+            arrows: true,
+            prevArrow: $('.section-construction-products-slider .stones-slider-arrow--prev'),
+            nextArrow: $('.section-construction-products-slider .stones-slider-arrow--next'),
+            responsive: [
+                { breakpoint: 1400, settings: { slidesToShow: 5 } },
+                { breakpoint: 1200, settings: { slidesToShow: 4 } },
+                { breakpoint: 992, settings: { slidesToShow: 3 } },
+                { breakpoint: 640, settings: { slidesToShow: 2 } },
+                { breakpoint: 420, settings: { slidesToShow: 1 } }
+            ]
+        });
+    }
+
+});
+</script>
+
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO SLIDER -->
+<div class="hero-section hero-slider-root">
+
+    <button type="button" class="hero-slider-arrow hero-slider-arrow--prev" aria-label="{% trans 'Previous' %}">
+        <span aria-hidden="true"></span>
+    </button>
+    
+    <button type="button" class="hero-slider-arrow hero-slider-arrow--next" aria-label="{% trans 'Next' %}">
+        <span aria-hidden="true"></span>
+    </button>
+
+    <div class="hero-slider">
+
+         <div class="hero-slide hero-slide--1">
+            <div class="hero-slide-inner">
+                <h2>{% trans "TOGETHER TOWARDS ONE GOAL" %}</h2>  
+                <h3>{% trans "EVERYTHING ON ONE PLACE" %}</h3>
+            </div>
+        </div>
+
+          <div class="hero-slide hero-slide--2">
+            <div class="hero-slide-inner">
+                <div class="hero-text-box">
+                    <h2>{% trans "NATURAL STONES MATERIALS" %}</h2>
+                    <h3>{% trans "WIDE RANGE OF PRODUCTS" %}</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-slide hero-slide--3">
+
+            <div class="hero-slide-inner"> 
+                <h2 >{% trans "CONSTRUCTION PRODUCTS" %}</h2>  
+            </div>
+
+        </div>
+        
+    </div>
+
+    <div class="hero-slider-dots-wrap">
+        <div class="hero-slider-dots"></div>
+    </div>
+
+</div>
+
+
+<!-- MAIN -->
+<div id="main">
+
+    <div class="stats_box">
+
+        <div class="stat-item">
+            <div class="icon-box">
+                <img src="{% static 'img/trust.svg' %}" />
+            </div>
+            <p>{% trans "Reliable Partner" %}</p>
+        </div>
+
+        <div class="stat-item">
+            <div class="icon-box">
+                <img src="{% static 'img/community.svg' %}" />
+            </div>
+            <p>{% trans "Specialized Team" %}</p>
+        </div>
+
+        <div class="stat-item">
+            <div class="icon-box">
+                <img src="{% static 'img/material.svg' %}" />
+            </div>
+            <p>{% trans "Quality Product Range" %}</p>
+        </div>
+
+        <div class="stat-item">
+            <div class="icon-box">
+                <img src="{% static 'img/fastdelivery.svg' %}" />
+            </div>
+            <p>{% trans "Fast and Reliable Delivery" %}</p>
+        </div>
+
+        <div class="stat-item">
+            <div class="icon-box">
+                <img src="{% static 'img/discount.svg' %}" />
+            </div>
+            <p>{% trans "Competitive Prices" %}</p>
+        </div>
+
+    </div>
+
+    <!-- CATEGORIES -->
+    <div class="section">
+        
+        <div class="cat_container">
+
+                <div class="cat_item">
+                    <img src="{% static 'img/high-quality-industrial-photo-of-modern-constructi 1.png' %}" />
+                    
+                    <div class="cat_item_textbox">
+                        <h3>{% trans "Construction Materials" %}</h3>
+                    </div>
+                </div>
+
+                <div class="cat_item">
+                    <img src="{% static 'img/stone.png' %}" />
+                    
+                    <div class="cat_item_textbox">
+                        <h3>{% trans "Natural Stones" %}</h3>
+                    </div>
+                </div>
+
+                <div class="cat_item">
+                    <img src="{% static 'img/polymer.png' %}" />
+                    
+                    <div class="cat_item_textbox">
+                        <h3>{% trans "Polymer Materials" %}</h3>
+                    </div>
+                </div>
+
+                <div class="cat_item">
+                    <img src="{% static 'img/asphalt-production-and-road-construction-process-- 1.png' %}" />
+                    
+                    <div class="cat_item_textbox">
+                        <h3>{% trans "Bituminous Materials" %}</h3>
+                    </div>
+                </div>
+
+        </div>
+
+    </div>
+
+    <!-- SPECIAL OFFERS -->
+    <div class="section">
+
+        <div class="section-header">
+            <h1>{% trans "Special offers" %}</h1>
+        </div>
+
+        <div class="index_product-container">
+
+           
+            {% for product in top_products %}
+
+            <div class="index_product-item">
+                <div class="product-card">
+                    {% if product.discount_amount%}
+                        <div class="badge-discount">-{{ product.discount_percent }}%</div>
+                    {% endif %}
+
+
+                    <button
+                        class="wishlist-btn {% if product.id in favorite_product_ids %}active{% endif %}"
+                        data-product-id="{{ product.id }}"
+                        data-url="{% url 'shop:toggle_favorite' product.id %}"
+                    >
+                         {% if product.id in favorite_product_ids %}
+                         <img
+                            src="{% static 'img/faved.svg'%}"
+                            alt="{{ product.name }}"
+                            />
+                        {% else %}
+                             <img
+                            src="{% static 'img/fave.svg'%}"
+                            alt="{{ product.name }}"
+                            />
+                        {% endif %}
+                    </button>
+
+                    <div class="product-image">
+                        <img
+                            src="{% if product.image %}{{ product.image.url }}{% else %}{% static 'img/no_image.png' %}{% endif %}"
+                            alt="{{ product.name }}"
+                        />
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <div class="product-info-row">
+                        
+                        <div>
+                            <p style="margin: 0;">{{ product.name|truncatewords:1|linebreaksbr }}</p>
+                            <div class="price-container">
+                                {% if product.discount_amount%}
+                                    <span class="old-price">{{ product.old_price|unlocalize|floatformat:0|intcomma  }}</span>
+                                {% endif %}
+                                {% if product.price %}
+                                    <span class="current-price">
+                                        {{ product.price|unlocalize|floatformat:0|intcomma }}
+                                    </span>
+                                {% endif %}
+                                <span class="currency">{% trans "dram" %}/{{ product.unit_of_measure.unit }}</span>
+                            </div>
+                        </div>
+                        
+                        
+                        <a href="{{ product.get_absolute_url }}">
+                            <button class="cart-btn">
+                                <img src="{% static 'img/blue_cart.svg' %}" class="icon" />
+                            </button>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="narrative">
+
+        <div class="text-box">
+            <h1 style="margin-bottom: 12px;">{% trans "About us" %}</h1>
+            <p>
+                
+                <b style="font-size: 18.57px;">{% trans "AG IMPEX" %}</b>
+                {% blocktrans %} 
+                    LLC was founded in 2018 with one clear goal: to become a reliable and long-term partner in the construction sector in Armenia.
+                {% endblocktrans %}
+                <br/>
+                {% blocktrans %}
+                    For more than 7 years, we have been providing the Armenian market with high-quality, certified construction goods at competitive prices through both import and wholesale/retail sales, 
+                    satisfying the requirements of both large construction companies and individual customers.
+                {% endblocktrans %}
+                <br/>
+                {% blocktrans %}
+                    Starting from 2026, "AG IMPEX" LLC is also entering the market with two new brands: Metals Holding and Prime Stone.
+                {% endblocktrans %}
+
+            </p>
+     
+        </div>
+
+        <div class="img-box">
+            <img src="{% static 'img/AG IMPEX WEB-05 1.png' %}" />
+        </div>
+
+    </div>
+
+    <!-- CONSTRUCTION PRODUCTS -->
+    <div class="section section-construction-products-slider">
+
+        <div class="section-header">
+            <h1>{% trans "Construction Goods" %}</h1>
+        </div>
+
+        <div class="stones-slider-wrap">
+
+            <button type="button" class="stones-slider-arrow stones-slider-arrow--prev" aria-label="{% trans 'Previous' %}">
+                <span aria-hidden="true"></span>
+            </button>
+
+            <div class="stones-slider2">
+
+                {% for product in all_construction_goods %}
+
+                <div class="index_product-item--stone">
+                    <div class="product-card">
+                        {% if product.discount_amount%}
+                            <div class="badge-discount">-{{ product.discount_percent|floatformat:0|intcomma }}%</div>
+                        {% endif %}
+                        <button
+                            class="wishlist-btn {% if product.id in favorite_product_ids %}active{% endif %}"
+                            data-product-id="{{ product.id }}"
+                            data-url="{% url 'shop:toggle_favorite' product.id %}"
+                        >
+                            {% if product.id in favorite_product_ids %}
+                            <img
+                                src="{% static 'img/faved.svg'%}"
+                                alt="{{ product.name }}"
+                                />
+                            {% else %}
+                                <img
+                                src="{% static 'img/fave.svg'%}"
+                                alt="{{ product.name }}"
+                                />
+                            {% endif %}
+                        </button>
+                        <div class="product-image">
+                            <img
+                                src="{% if product.image %}{{ product.image.url }}{% else %}{% static 'img/no_image.png' %}{% endif %}"
+                                alt="{{ product.name }}"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="product-info" style="margin-top: 12px;">
+                        <div class="product-info-row">
+                            
+                            <div>
+                                <p style="margin: 0;">{{ product.name|truncatewords:1|linebreaksbr }}</p>
+                                <div class="price-container">
+                                    {% if product.discount_amount%}
+                                        <span class="old-price">{{ product.old_price|unlocalize|floatformat:0|intcomma }}</span>
+                                    {% endif %}
+                                    {% if product.price %}
+                                        <span class="current-price">
+                                            <!-- {{ product.price|localize|floatformat:0|intcomma }} -->
+                                              {{ product.price|localize|floatformat:0|intcomma }}
+                                        </span>
+                                    {% endif %}
+                                    <span class="currency">{% trans "dram" %}/{{ product.unit_of_measure.unit }}</span>
+                                </div>
+                            </div>
+                            
+                            
+                            <a href="{{ product.get_absolute_url }}">
+                                <button class="cart-btn">
+                                    <img src="{% static 'img/blue_cart.svg' %}" class="icon" />
+                                </button>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+            <button type="button" class="stones-slider-arrow stones-slider-arrow--next" aria-label="{% trans 'Next' %}">
+                <span aria-hidden="true"></span>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- NATURAL STONES -->
+    <div class="section section-natural-stones-slider" >
+
+        <div class="section-header">
+             <h1>{% trans "Natural Stones" %}</h1>
+        </div>
+
+        <div class="stones-slider-wrap">
+
+            <button type="button" class="stones-slider-arrow stones-slider-arrow--prev" aria-label="{% trans 'Previous' %}">
+                <span aria-hidden="true"></span>
+            </button>
+       
+
+            <div class="stones-slider">
+
+                {% for product in all_natural_stones %}
+                <div class="index_product-item--stone">
+                    <div class="product-card">
+                
+                        <button
+                            class="wishlist-btn {% if product.id in favorite_product_ids %}active{% endif %}"
+                            data-product-id="{{ product.id }}"
+                            data-url="{% url 'shop:toggle_favorite' product.id %}"
+                        >
+                            {% if product.id in favorite_product_ids %}
+                            <img
+                                src="{% static 'img/faved.svg'%}"
+                                alt="{{ product.name }}"
+                                />
+                            {% else %}
+                                <img
+                                src="{% static 'img/fave.svg'%}"
+                                alt="{{ product.name }}"
+                                />
+                            {% endif %}
+                        </button>
+                        <div class="product-image">
+                            <img
+                                src="{% if product.image %}{{ product.image.url }}{% else %}{% static 'img/no_image.png' %}{% endif %}"
+                                alt="{{ product.name }}"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="product-info nat-stn" style="margin-top: 12px;">
+                        <div class="product-info-row">
+                            
+                            <div>
+                                <p style="margin: 0;">{{ product.name|truncatewords:3|linebreaksbr }}</p>
+                            </div>
+                            
+                            
+                            <a href="{{ product.get_absolute_url }}">
+                                <button class="cart-btn">
+                                    <img src="{% static 'img/blue_cart.svg' %}" class="icon" />
+                                </button>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+                {% endfor %}
+
+            </div>
+
+
+            <button type="button" class="stones-slider-arrow stones-slider-arrow--next" aria-label="{% trans 'Next' %}">
+                <span aria-hidden="true"></span>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- SERVICES -->
+    <div class="section" id="transport-section">
+
+        <div class="section-header">
+             <h1>{% trans "Services" %}</h1>
+        </div>
+
+            <div class="transport-banner">
+                <!-- Truck Image -->
+                <div class="transport-banner__image-wrap">
+                    <img src="{% static 'img/truck.png' %}" alt="AG IMPEX Truck" class="transport-banner__image" >
+                </div>
+
+                <!-- Blue Overlay Bar -->
+                <div class="transport-banner__bar">
+                    <div class="transport-banner__bar-inner">
+                        <h1 class="transport-banner__title" style="margin-right: 16px;">{% trans "Cargo Transportation" %}</h1>
+
+                        <div class="transport-banner__flags">
+                            <span class="transport-banner__flag">
+                                <img src="{% static 'img/ru.png' %}" alt="Russia">
+                            </span>
+                            <span class="transport-banner__flag">
+                                <img src="{% static 'img/ge.png' %}" alt="Georgia">
+                            </span>
+                            <span class="transport-banner__flag">
+                                <img src="{% static 'img/ir.png' %}" alt="Iran">
+                            </span>
+                            <span class="transport-banner__flag">
+                                <img src="{% static 'img/in.png' %}" alt="India">
+                            </span>
+                            <span class="transport-banner__flag">
+                                <img src="{% static 'img/chi.png' %}" alt="China">
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+            
+            <div class="transport-banner transport-banner--reverse">
+                <!-- Truck Image -->
+                <div class="transport-banner__image-wrap">
+                    <img src="{% static 'img/workers.png' %}" alt="AG IMPEX Truck" class="transport-banner__image">
+                </div>
+
+                <!-- Blue Overlay Bar -->
+                <div class="transport-banner__bar">
+                    <div class="transport-banner__bar-inner">
+                        <h1 class="transport-banner__title" >{% blocktrans %} Import and sale of <br/> construction products {% endblocktrans %}</h1>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="transport-banner">
+                <!-- Truck Image -->
+                <div class="transport-banner__image-wrap">
+                    <img src="{% static 'img/bitumentruck.png' %}" alt="AG IMPEX Truck" class="transport-banner__image" >
+                </div>
+
+                <!-- Blue Overlay Bar -->
+                <div class="transport-banner__bar">
+                    <div class="transport-banner__bar-inner">
+                        <h1 class="transport-banner__title">{% trans "Bitumen Tanker" %}</h1>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+
+    <!-- PARTNERS -->
+    <div class="section">
+
+        <div class="section-header">
+             <h1>{% trans "Our Partners" %}</h1>
+        </div>
+
+
+        <div class="partner-marquee">
+            <div class="partner-track">
+                <!-- First set -->
+                <img src="{% static 'img/partner1.png' %}" alt="Partner 1">
+                <img src="{% static 'img/partner2.png' %}" alt="Partner 2">
+                <img src="{% static 'img/partner3.png' %}" alt="Partner 3">
+                <img src="{% static 'img/partner4.png' %}" alt="Partner 4">
+                <img src="{% static 'img/partner5.png' %}" alt="Partner 5">
+                <img src="{% static 'img/partner6.png' %}" alt="Partner 6">
+                <img src="{% static 'img/partner7.png' %}" alt="Partner 7">
+                <img src="{% static 'img/partner8.png' %}" alt="Partner 8">
+                <img src="{% static 'img/partner9.png' %}" alt="Partner 9">
+                <img src="{% static 'img/partner10.png' %}" alt="Partner 10">
+                <img src="{% static 'img/partner11.png' %}" alt="Partner 11">
+                <img src="{% static 'img/partner12.png' %}" alt="Partner 12">
+                <!-- Duplicate set for seamless loop -->
+                <img src="{% static 'img/partner1.png' %}" alt="Partner 1">
+                <img src="{% static 'img/partner2.png' %}" alt="Partner 2">
+                <img src="{% static 'img/partner3.png' %}" alt="Partner 3">
+                <img src="{% static 'img/partner4.png' %}" alt="Partner 4">
+                <img src="{% static 'img/partner5.png' %}" alt="Partner 5">
+                <img src="{% static 'img/partner6.png' %}" alt="Partner 6">
+                <img src="{% static 'img/partner7.png' %}" alt="Partner 7">
+                <img src="{% static 'img/partner8.png' %}" alt="Partner 8">
+                <img src="{% static 'img/partner9.png' %}" alt="Partner 9">
+                <img src="{% static 'img/partner10.png' %}" alt="Partner 10">
+                <img src="{% static 'img/partner11.png' %}" alt="Partner 11">
+                <img src="{% static 'img/partner12.png' %}" alt="Partner 12">
+            </div>
+        </div>
+
+    </div>
+
+    <!--CCONTACT -->
+    <div class="section">
+
+        <div class="section-header">
+             <h1>{% trans "Message" %}</h1>
+        </div>
+
+
+        <form action="{% url 'website:send_message' %}" method="POST" enctype="multipart/form-data" class="contact-container">
+            {% csrf_token %}
+
+            <div class="input-row">
+                <input type="text" name="name" placeholder="{% trans 'Name' %}">
+                <input type="email" name="email" placeholder="{% trans 'Email Address' %}">
+            </div>
+
+            <input type="text" name="subject" placeholder="{% trans 'Subject' %}">
+
+            <textarea name="message" placeholder="{% trans 'Your Message' %}"></textarea>
+
+            <label for="pdf-upload" class="upload-container">
+                <span class="upload-text">{% trans 'Upload Files' %}</span>
+            </label>
+            
+
+            <p id="file-name" style="font-size: 13px; color: #555;"></p>
+
+           
+
+            <input id="pdf-upload" name="file" type="file" accept=".pdf" />
+
+            <button type="submit"  class="send-btn">{% trans "Send Message" %}</button>
+        </form>
+
+         <script>
+                const fileInput = document.getElementById('pdf-upload');
+                const fileNameDisplay = document.getElementById('file-name');
+
+                fileInput.addEventListener('change', function () {
+                    if (this.files.length > 0) {
+                        fileNameDisplay.textContent = this.files[0].name;
+                    } else {
+                        fileNameDisplay.textContent = 'send';
+                    }
+                });
+            </script>
+        
+    </div>
+
+    <!-- CATALOGS -->
+    {% get_current_language as LANGUAGE_CODE %}
+    {% if LANGUAGE_CODE == 'hy' %}
+        <img src="{% static 'img/cat-hy.jpg' %}" alt="Catalog image" class="responsive-img">
+    {% elif LANGUAGE_CODE == 'ru' %}
+        <img src="{% static 'img/cat-ru.jpg' %}" alt="Catalog image" class="responsive-img">
+    {% else %}
+        <img src="{% static 'img/cat-en.jpg' %}" class="responsive-img" alt="English">
+    {% endif %}
+
+
+</div>
+</div
+
+{% endblock %}

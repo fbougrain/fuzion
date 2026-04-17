@@ -1,0 +1,742 @@
+# Copyright (C) 2026 AGIMPEX
+# This file is distributed under the same license as the PACKAGE package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-13 04:13+0100\n"
+"PO-Revision-Date: 2026-04-15 00:12+0000\n"
+"Last-Translator:   <>\n"
+"Language-Team: Armenian <LL@li.org>\n"
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Translated-Using: django-rosetta 0.10.3\n"
+
+#: administration/templates/administration/admin_base.html:28
+msgid "Agimpex"
+msgstr "ԱԳ ԻՄՊԵՔՍ"
+
+#: administration/templates/administration/admin_base.html:35
+#: administration/templates/administration/admin_base.html:87
+msgid "Dashboard"
+msgstr "Վահանակ"
+
+#: administration/templates/administration/admin_base.html:40
+#: administration/templates/administration/users/user_details.html:21
+msgid "Profile"
+msgstr "Պրոֆիլ"
+
+#: administration/templates/administration/admin_base.html:47
+#: administration/templates/administration/administration_dashboard.html:79
+#: administration/templates/administration/order/order_list.html:14
+msgid "Orders"
+msgstr "Պատվերներ"
+
+#: administration/templates/administration/admin_base.html:52
+msgid "Products"
+msgstr "Ապրանքներ"
+
+#: administration/templates/administration/admin_base.html:58
+msgid "Category"
+msgstr "Կատեգորիա"
+
+#: administration/templates/administration/admin_base.html:71
+msgid "Units of Measure"
+msgstr "Չափման միավորներ"
+
+#: administration/templates/administration/admin_base.html:76
+msgid "Subscribers"
+msgstr "Բաժանորդներ"
+
+#: administration/templates/administration/admin_base.html:86
+msgid "Aglmpex / Dashboard"
+msgstr "Վահանակ"
+
+#: administration/templates/administration/admin_base.html:129
+msgid "☰"
+msgstr "☰"
+
+#: administration/templates/administration/admin_base.html:135
+msgid "Sign Out"
+msgstr "Դուրս գալ"
+
+#: administration/templates/administration/administration_dashboard.html:4
+msgid "Admin: Dashboard"
+msgstr "Վահանակ"
+
+#: administration/templates/administration/administration_dashboard.html:11
+msgid "Today's Money"
+msgstr "Այսօրվա գումար"
+
+#: administration/templates/administration/administration_dashboard.html:21
+msgid "Today's Orders"
+msgstr ""
+
+#: administration/templates/administration/administration_dashboard.html:31
+msgid "App Products"
+msgstr ""
+
+#: administration/templates/administration/administration_dashboard.html:41
+#: administration/templates/administration/administration_dashboard.html:71
+msgid "Sales"
+msgstr "Վաճառքներ"
+
+#: administration/templates/administration/administration_dashboard.html:58
+msgid "Active Orders"
+msgstr "Ակտիվ պատվերներ"
+
+#: administration/templates/administration/administration_dashboard.html:59
+msgid "than last week"
+msgstr "քան անցած շաբաթ"
+
+#: administration/templates/administration/administration_dashboard.html:63
+msgid "Users"
+msgstr "Օգտատերեր"
+
+#: administration/templates/administration/administration_dashboard.html:87
+msgid "Items"
+msgstr "Ապրանքներ"
+
+#: administration/templates/administration/administration_dashboard.html:99
+msgid "Sales overview"
+msgstr "Վաճառքների ամփոփում"
+
+#: administration/templates/administration/administration_dashboard.html:100
+msgid "more in 2021"
+msgstr "ավելին 2021 թվականին"
+
+#: administration/templates/administration/administration_dashboard.html:139
+msgid "Apr"
+msgstr "Ապր"
+
+#: administration/templates/administration/administration_dashboard.html:140
+msgid "May"
+msgstr "Մայ"
+
+#: administration/templates/administration/administration_dashboard.html:141
+msgid "Jun"
+msgstr "Հուն"
+
+#: administration/templates/administration/administration_dashboard.html:142
+msgid "Jul"
+msgstr "Հուլ"
+
+#: administration/templates/administration/administration_dashboard.html:143
+msgid "Aug"
+msgstr "Օգս"
+
+#: administration/templates/administration/administration_dashboard.html:144
+msgid "Sep"
+msgstr "Սեպ"
+
+#: administration/templates/administration/administration_dashboard.html:145
+msgid "Oct"
+msgstr "Հոկ"
+
+#: administration/templates/administration/administration_dashboard.html:146
+msgid "Nov"
+msgstr "Նոյ"
+
+#: administration/templates/administration/administration_dashboard.html:147
+msgid "Dec"
+msgstr "Դեկ"
+
+#: administration/templates/administration/category/edit_category.html:14
+msgid "Edit Category"
+msgstr "Խմբագրել կատեգորիան"
+
+#: administration/templates/administration/order/order_list.html:21
+#: administration/templates/administration/order/order_list.html:32
+#: administration/templates/administration/users/user_details.html:43
+#: website/templates/website/contact.html:46
+msgid "Email"
+msgstr "Էլ.փոստ"
+
+#: administration/templates/administration/order/order_list.html:22
+#: administration/templates/administration/order/order_list.html:33
+msgid "Desc"
+msgstr "Նկարագրություն"
+
+#: administration/templates/administration/order/order_list.html:23
+#: administration/templates/administration/order/order_list.html:34
+msgid "Created"
+msgstr "Ստեղծված"
+
+#: administration/templates/administration/order/order_list.html:24
+#: administration/templates/administration/order/order_list.html:35
+msgid "Price"
+msgstr "Գին"
+
+#: administration/templates/administration/order/order_list.html:25
+#: administration/templates/administration/order/order_list.html:36
+msgid "Paid"
+msgstr "Վճարված"
+
+#: administration/templates/administration/order/order_list.html:26
+msgid "Actions"
+msgstr "Գործողություններ"
+
+#: administration/templates/administration/order/order_list.html:38
+msgid "Action"
+msgstr "Գործողություն"
+
+#: administration/templates/administration/order/order_list.html:49
+msgid "Delete Order"
+msgstr "Ջնջել պատվերը"
+
+#: administration/templates/administration/order/order_list.html:50
+msgid "Delete"
+msgstr "Ջնջել"
+
+#: administration/templates/administration/order/order_list.html:59
+msgid "There are no orders here"
+msgstr "Այստեղ պատվերներ չկան"
+
+#: administration/templates/administration/users/user_details.html:27
+msgid "CEO / Co-Founder"
+msgstr "Գլխավոր տնօրեն / Համահիմնադիր"
+
+#: administration/templates/administration/users/user_details.html:33
+msgid "Profile Information"
+msgstr "Պրոֆիլի տեղեկատվություն"
+
+#: administration/templates/administration/users/user_details.html:38
+msgid "Full Name"
+msgstr "Ամբողջական անուն"
+
+#: administration/templates/administration/users/user_details.html:48
+#: website/templates/website/website_base.html:339
+msgid "Phone"
+msgstr "Հեռախոս"
+
+#: administration/templates/administration/users/user_details.html:53
+#: administration/templates/administration/users/user_details.html:54
+msgid "Location"
+msgstr "Գտնվելու վայր"
+
+#: administration/templates/administration/users/user_details.html:58
+msgid "About Me"
+msgstr "Իմ մասին"
+
+#: administration/templates/administration/users/user_details.html:59
+msgid "Say something about yourself"
+msgstr "Մի փոքր պատմեք ձեր մասին"
+
+#: administration/templates/administration/users/user_details.html:64
+msgid "SAVE CHANGES"
+msgstr "ՊԱՀՊԱՆԵԼ ՓՈՓՈԽՈՒԹՅՈՒՆՆԵՐԸ"
+
+#: cart/templates/cart/detail.html:5 cart/templates/cart/detail.html:19
+#: shop/templates/shop/product/favorite_list.html:16
+msgid "Your shopping cart"
+msgstr "Ձեր գնումների զամբյուղը"
+
+#: cart/templates/cart/detail.html:17
+#: website/templates/website/website_base.html:239
+msgid "Cart"
+msgstr "Զամբյուղ"
+
+#: cart/templates/cart/detail.html:21
+#: shop/templates/shop/product/favorite_list.html:18
+msgid "item"
+msgstr "ապրանք"
+
+#: cart/templates/cart/detail.html:94 static/styles/cart_artifact.html:264
+msgid "Order Summary"
+msgstr "Պատվերի ամփոփում"
+
+#: cart/templates/cart/detail.html:104 static/styles/cart_artifact.html:273
+msgid "Total"
+msgstr "Ընդհանուր"
+
+#: cart/templates/cart/detail.html:110
+msgid "Place order"
+msgstr "Անցկացնել պատվերը"
+
+#: cart/templates/cart/detail.html:114 cart/templates/cart/detail.html:127
+#: orders/templates/orders/order/created.html:20
+#: shop/templates/shop/product/favorite_list.html:104
+#: static/styles/cart_artifact.html:259 static/styles/cart_artifact.html:297
+#: website/templates/website/construction.html:122
+#: website/templates/website/search.html:90
+msgid "Continue shopping"
+msgstr "Շարունակել գնումները"
+
+#: cart/templates/cart/detail.html:125 static/styles/cart_artifact.html:295
+msgid "Your cart is empty."
+msgstr "Ձեր զամբյուղը դատարկ է։"
+
+#: orders/templates/orders/order/created.html:16
+msgid ""
+" Your order has been successfully completed. Your Tracking code has been "
+"sent to "
+msgstr "Ձեր պատվերը հաջողությամբ ավարտվել է։ Ձեր հետևման կոդը ուղարկվել է "
+
+#: shop/templates/shop/product/detail.html:118
+msgid "Select"
+msgstr ""
+
+#: shop/templates/shop/product/detail.html:153
+#: shop/templates/shop/product/favorite_list.html:80
+#: shop/templates/shop/product/list.html:162
+#: website/templates/website/construction.html:98
+#: website/templates/website/discount.html:122
+#: website/templates/website/index.html:279
+#: website/templates/website/index.html:394
+#: website/templates/website/natural_stones.html:133
+msgid "dram"
+msgstr "դրամ"
+
+#: shop/templates/shop/product/favorite_list.html:14
+msgid "My favourites"
+msgstr "Իմ սիրելի ապրանքները"
+
+#: shop/templates/shop/product/favorite_list.html:102
+msgid "There are no favourite products here"
+msgstr "Այստեղ սիրելի ապրանքներ չկան"
+
+#: shop/templates/shop/product/list.html:22
+#: shop/templates/shop/product/list.html:47
+#: shop/templates/shop/product/list.html:70
+#: website/templates/website/discount.html:18
+msgid "Product Categories"
+msgstr "Ապրանքների կատեգորիաներ"
+
+#: shop/templates/shop/product/list.html:180
+#: website/templates/website/discount.html:138
+#: website/templates/website/natural_stones.html:172
+msgid "There are no products here"
+msgstr "Այստեղ ապրանքներ չկան"
+
+#: static/styles/cart_artifact.html:277
+msgid " Place order "
+msgstr "Անցկացնել պատվերը"
+
+#: website/templates/website/construction.html:6
+msgid "Construction"
+msgstr "Շինարարություն"
+
+#: website/templates/website/construction.html:29
+#: website/templates/website/construction.html:120
+msgid "There are no construction here"
+msgstr "Այստեղ շինարարական նյութեր չկան"
+
+#: website/templates/website/construction.html:36
+msgid "Happy shopping"
+msgstr "ԲԱՐԻ ԳՆՈՒՄՆԵՐ"
+
+#: website/templates/website/contact.html:11
+#: website/templates/website/website_base.html:337
+msgid "Contact Us"
+msgstr "ԿԱՊ ՄԵԶ ՀԵՏ"
+
+#: website/templates/website/contact.html:26
+msgid "Address"
+msgstr "Հասցե"
+
+#: website/templates/website/contact.html:38
+#: website/templates/website/website_base.html:255
+#: website/templates/website/website_base.html:290
+msgid "Contact"
+msgstr "Կապ"
+
+#: website/templates/website/contact.html:56
+#: website/templates/website/index.html:618
+msgid "Message"
+msgstr "Հաղորդագրություն"
+
+#: website/templates/website/contact.html:64
+#: website/templates/website/index.html:626
+msgid "Name"
+msgstr "Անուն"
+
+#: website/templates/website/contact.html:65
+#: website/templates/website/index.html:627
+msgid "Email Address"
+msgstr "Էլ. հասցե"
+
+#: website/templates/website/contact.html:68
+#: website/templates/website/index.html:630
+msgid "Subject"
+msgstr "Վերնագիր"
+
+#: website/templates/website/contact.html:70
+#: website/templates/website/index.html:632
+msgid "Your Message"
+msgstr "Ուղարկել հաղորդագրություն"
+
+#: website/templates/website/contact.html:73
+#: website/templates/website/index.html:635
+msgid "Upload Files"
+msgstr "Կցել ֆայլեր"
+
+#: website/templates/website/contact.html:83
+#: website/templates/website/index.html:645
+msgid "Send Message"
+msgstr "Ուղարկել հաղորդագրություն"
+
+#: website/templates/website/discount.html:6
+#: website/templates/website/website_base.html:250
+#: website/templates/website/website_base.html:286
+msgid "Discount"
+msgstr "ԶԵՂՉ "
+
+#: website/templates/website/discount.html:27
+msgid "Construction Products"
+msgstr ""
+"Շինարարական\n"
+"Ապրանքներ"
+
+#: website/templates/website/discount.html:35
+#: website/templates/website/index.html:204
+msgid "Polymer Materials"
+msgstr "Պոլիմերային նյութեր"
+
+#: website/templates/website/discount.html:43
+msgid "Petrochemical Materials"
+msgstr "Պոլիմերային նյութեր"
+
+#: website/templates/website/discount.html:51
+#: website/templates/website/index.html:196
+#: website/templates/website/index.html:427
+#: website/templates/website/natural_stones.html:6
+#: website/templates/website/website_base.html:189
+#: website/templates/website/website_base.html:253
+#: website/templates/website/website_base.html:288
+msgid "Natural Stones"
+msgstr "Բնական քարեր"
+
+#: website/templates/website/index.html:6
+msgid "Home"
+msgstr "Գլխավոր"
+
+#: website/templates/website/index.html:94
+#: website/templates/website/index.html:341
+#: website/templates/website/index.html:432
+msgid "Previous"
+msgstr "Նախորդ"
+
+#: website/templates/website/index.html:98
+#: website/templates/website/index.html:414
+#: website/templates/website/index.html:491
+msgid "Next"
+msgstr "Հաջորդ"
+
+#: website/templates/website/index.html:106
+msgid "TOGETHER TOWARDS ONE GOAL"
+msgstr "ՇԻՆԱՐԱՐԱԿԱՆ ԱՊՐԱՆՔՆԵՐ"
+
+#: website/templates/website/index.html:107
+msgid "EVERYTHING ON ONE PLACE"
+msgstr "ԱՆՄԻՋԱՊԵՍ ԱՐՏԱԴՐՈՂՆԵՐԻՑ"
+
+#: website/templates/website/index.html:114
+msgid "NATURAL STONES MATERIALS"
+msgstr "ԲՆԱԿԱՆ ՔԱՐԵՐԻ"
+
+#: website/templates/website/index.html:115
+msgid "WIDE RANGE OF PRODUCTS"
+msgstr "ԼԱՅՆ ՏԵՍԱԿԱՆԻ"
+
+#: website/templates/website/index.html:123
+msgid "CONSTRUCTION PRODUCTS"
+msgstr "ՄԻԱՍԻՆ ԴԵՊԻ ՄԵԿ ՆՊԱՏԱԿ"
+
+#: website/templates/website/index.html:146
+msgid "Reliable Partner"
+msgstr "Վստահելի գործընկեր"
+
+#: website/templates/website/index.html:153
+msgid "Specialized Team"
+msgstr "Մասնագիտական թիմ"
+
+#: website/templates/website/index.html:160
+msgid "Quality Product Range"
+msgstr "Որակյալ ապրանքատեսականի"
+
+#: website/templates/website/index.html:167
+msgid "Fast and Reliable Delivery"
+msgstr "Արագ և հուսալի առաքում"
+
+#: website/templates/website/index.html:174
+msgid "Competitive Prices"
+msgstr "Մրցունակ գներ"
+
+#: website/templates/website/index.html:188
+msgid "Construction Materials"
+msgstr ""
+"Շինարարական\n"
+"Ապրանքներ"
+
+#: website/templates/website/index.html:212
+msgid "Bituminous Materials"
+msgstr "Նավթաքիմիական նյութեր"
+
+#: website/templates/website/index.html:224
+msgid "Special offers"
+msgstr "ՀԱՏՈՒԿ ԱՌԱՋԱՐԿ"
+
+#: website/templates/website/index.html:305
+#: website/templates/website/services.html:33
+msgid "About us"
+msgstr "Մեր մասին"
+
+#: website/templates/website/index.html:308
+msgid "AG IMPEX"
+msgstr "ԱԳ ԻՄՊԵՔՍ"
+
+#: website/templates/website/index.html:309
+msgid ""
+" \n"
+"                    LLC was founded in 2018 with one clear goal: to become a reliable and long-term partner in the construction sector in Armenia.\n"
+"                "
+msgstr ""
+"ՍՊԸ-ն հիմնադրվել է 2018 թվականին՝ մեկ հստակ նպատակով՝ դառնալ շինարարական "
+"ոլորտի վստահելի և երկարաժամկետ գործընկերը Հայաստանում:"
+
+#: website/templates/website/index.html:313
+msgid ""
+"\n"
+"                    For more than 7 years, we have been providing the Armenian market with high-quality, certified construction goods at competitive prices through both import and wholesale/retail sales, \n"
+"                    satisfying the requirements of both large construction companies and individual customers.\n"
+"                "
+msgstr ""
+"\n"
+"Ավելի քան 7 տարի մենք ՀՀ շուկայում ապահովում ենք բարձրորակ, սերտիֆիկացված և մրցունակ գներով շինարարական ապրանքների ներմուծում և մանրամեծածախ վաճառք՝ բավարարելով թե՛ խոշոր շինարարական ընկերությունների, թե՛ անհատ պատվիրատուների պահանջները։"
+
+#: website/templates/website/index.html:318
+msgid ""
+"\n"
+"                    Starting from 2026, \"AG IMPEX\" LLC is also entering the market with two new brands: Metals Holding and Prime Stone.\n"
+"                "
+msgstr ""
+"\n"
+"2026 թվականից «ԱԳ ԻՄՊԵՔՍ» ՍՊԸ-ն շուկայում հանդես է գալիս նաև երկու նոր ապրանքանիշերով՝ Metals Holding և Prime Stone։\n"
+"Ձեր շինարարության ամուր հենարանը։"
+
+#: website/templates/website/index.html:336
+#: website/templates/website/website_base.html:188
+#: website/templates/website/website_base.html:252
+#: website/templates/website/website_base.html:287
+msgid "Construction Goods"
+msgstr ""
+"Շինարարական\n"
+"Ապրանքներ"
+
+#: website/templates/website/index.html:504
+#: website/templates/website/services.html:6
+#: website/templates/website/website_base.html:254
+#: website/templates/website/website_base.html:289
+msgid "Services"
+msgstr "Ծառայություններ"
+
+#: website/templates/website/index.html:516
+#: website/templates/website/services.html:95
+msgid "Cargo Transportation"
+msgstr "Բեռնափոխադրում"
+
+#: website/templates/website/index.html:550
+msgid " Import and sale of <br/> construction products "
+msgstr "Շինարարական ապրանքների <br/> ներմուծում և վաճառք"
+
+#: website/templates/website/index.html:565
+msgid "Bitumen Tanker"
+msgstr "Բիտումատար"
+
+#: website/templates/website/index.html:576
+msgid "Our Partners"
+msgstr "Մեր գործընկերները"
+
+#: website/templates/website/natural_stones.html:24
+msgid "Natural stone materials"
+msgstr "Բնական քարեր"
+
+#: website/templates/website/natural_stones.html:25
+msgid "Wide range of products"
+msgstr "Լայն տեսականի"
+
+#: website/templates/website/natural_stones.html:40
+msgid "Crystal Marble"
+msgstr "Բյուրեղյա մարմար"
+
+#: website/templates/website/natural_stones.html:45
+msgid "Marble"
+msgstr "Մարմար"
+
+#: website/templates/website/natural_stones.html:50
+msgid "Onyx"
+msgstr "Գրանիտ"
+
+#: website/templates/website/natural_stones.html:55
+msgid "Granite"
+msgstr "Տրավերտին"
+
+#: website/templates/website/natural_stones.html:60
+msgid "Travertine"
+msgstr "Կրաքար"
+
+#: website/templates/website/natural_stones.html:65
+#: website/templates/website/natural_stones.html:70
+msgid "Cobblestone"
+msgstr "Կիրառություն"
+
+#: website/templates/website/natural_stones.html:75
+msgid "Application"
+msgstr "Գործողություն"
+
+#: website/templates/website/search.html:6
+#: website/templates/website/search.html:15
+#: website/templates/website/website_base.html:170
+msgid "Search"
+msgstr "Որոնում"
+
+#: website/templates/website/search.html:88
+msgid "No Search results here"
+msgstr "Որոնման արդյունքներ չկան"
+
+#: website/templates/website/services.html:16
+msgid "Our Services"
+msgstr "Մեր ծառայությունները"
+
+#: website/templates/website/services.html:18
+msgid ""
+" \"AGIMPEX<br/>\n"
+"                Everything Materials here\" "
+msgstr "«AG IMPEX Ամեն ինչ նյութերի համար»"
+
+#: website/templates/website/services.html:21
+msgid "Order Now"
+msgstr "Պատվիրել հիմա"
+
+#: website/templates/website/services.html:35
+msgid ""
+"\n"
+"                    \"AG IMPEX\" LLC was founded in 2018 with one clear goal: to become a reliable and long-term partner in the construction sector in Armenia.\n"
+"                    For more than 7 years, we have been providing the Armenian market with high-quality, certified construction goods at competitive prices through both import and wholesale/retail sales, satisfying the requirements of both large construction companies and individual customers.\n"
+"                    Starting from 2026, \"AG IMPEX\" LLC is also entering the market with two new brands: Metals Holding and Prime Stone.\n"
+"                    "
+msgstr ""
+"\n"
+"Ավելի քան 7 տարի մենք ՀՀ շուկայում ապահովում ենք բարձրորակ, սերտիֆիկացված և մրցունակ գներով շինարարական ապրանքների ներմուծում և մանրամեծածախ վաճառք՝ բավարարելով թե՛ խոշոր շինարարական ընկերությունների, թե՛ անհատ պատվիրատուների պահանջները։"
+
+#: website/templates/website/services.html:41
+msgid "Read more"
+msgstr "Կարդալ ավելին"
+
+#: website/templates/website/services.html:57
+msgid "Delivery"
+msgstr "Առաքում"
+
+#: website/templates/website/services.html:59
+msgid ""
+"\n"
+"                    Expanding the field of activity, we also offer a delivery service.\n"
+"                    It includes the following: cargo loading, transportation, handling.\n"
+"                    "
+msgstr ""
+"\n"
+"Ընդլայնելով գործունեության ոլորտը՝ մենք առաջարկում ենք նաև առաքման ծառայություն: Այն ներառում է՝ բեռների բարձում, տեղափոխում և բեռնաթափում:"
+
+#: website/templates/website/services.html:67
+msgid "AG IMPEX Truck Delivery"
+msgstr "AG IMPEX բեռնատար առաքում"
+
+#: website/templates/website/services.html:74
+msgid "Transport"
+msgstr "Փոխադրում"
+
+#: website/templates/website/services.html:75
+msgid "AG IMPEX Trucking services"
+msgstr "AG IMPEX բեռնափոխադրման ծառայություններ"
+
+#: website/templates/website/services.html:79
+msgid "Trucking"
+msgstr "Բեռնափոխադրում"
+
+#: website/templates/website/services.html:81
+msgid ""
+"\n"
+"                    In order to ensure the most comfort of our partners and the high quality\n"
+"                    of cargo transportation, we replenish the range of existing vehicles and\n"
+"                    have different types of trucks, bitumen trucks, etc.\n"
+"                    "
+msgstr ""
+"\n"
+"Մեր գործընկերների առավելագույն հարմարավետությունն ու բեռնափոխադրումների բարձր որակն ապահովելու նպատակով մենք համալրում ենք առկա տրանսպորտային միջոցների շարքը և ունենք տարբեր տեսակի բեռնատարներ, բիտումատարներ և այլն։"
+
+#: website/templates/website/services.html:117
+msgid "Import and Sale of Construction Materials"
+msgstr "Շինարարական ապրանքների ներմուծում և վաճառք"
+
+#: website/templates/website/services.html:129
+msgid "Bitumen Transporter"
+msgstr "Բիտումատար"
+
+#: website/templates/website/website_base.html:75
+msgid "Loading..."
+msgstr "Բեռնվում է..."
+
+#: website/templates/website/website_base.html:84
+msgid "  \"Working hours – 09:00 to 18:00, Mon–Sat\" "
+msgstr "«Աշխատաժամեր – 09:00–18:00, Երկ–Շբ»"
+
+#: website/templates/website/website_base.html:179
+msgid "Catalogs"
+msgstr "Կատալոգներ"
+
+#: website/templates/website/website_base.html:208
+msgid "Login/Sign in"
+msgstr "Մուտք"
+
+#: website/templates/website/website_base.html:226
+msgid "Favourites"
+msgstr "Ընտրվածներ"
+
+#: website/templates/website/website_base.html:250
+#: website/templates/website/website_base.html:286
+msgid "SPECIAL OFFER"
+msgstr "ՀԱՏՈՒԿ ԱՌԱՋԱՐԿ"
+
+#: website/templates/website/website_base.html:285
+msgid "Quick Links"
+msgstr "ԱՐԱԳ ՀՂՈՒՄՆԵՐ"
+
+#: website/templates/website/website_base.html:338
+msgid "Yerevan, Davit Anhaght 23/10 floor 5 "
+msgstr "Երևան, Դավիթ Անհաղթ 23/10, 5-րդհարկ"
+
+#~ msgid "Quartz"
+#~ msgstr "Խորանարդ քար"
+
+#~ msgid "Update Category"
+#~ msgstr "Թարմացնել կատեգորիան"
+
+#~ msgid "Cancel"
+#~ msgstr "Չեղարկել"
+
+#~ msgid "UP TO 25"
+#~ msgstr "ԶԵՂՉ "
+
+#, python-format
+#~ msgid "UP TO 25%%"
+#~ msgstr "ԶԵՂՉ "
+
+#~ msgid "Limestone"
+#~ msgstr "Խորանարդ քար"
+
+#~ msgid "Together towards one goal"
+#~ msgstr "ՇԻՆԱՐԱՐԱԿԱՆ ԱՊՐԱՆՔՆԵՐ"
+
+#~ msgid "Everything on One place"
+#~ msgstr "Ամեն ինչ մեկ վայրում"
+
+#~ msgid "Directly from manufacturers"
+#~ msgstr "Ուղղակի արտադրողներից"
+
+#, fuzzy
+#~ msgid "Contact us"
+#~ msgstr "Կապ մեզ հետ"

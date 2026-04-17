@@ -1,0 +1,119 @@
+{% extends "website/website_base.html" %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}Agimpex: Contact {% endblock %}
+{% block content %}
+
+ <div class="page_hero">
+
+        <div class="">
+            <h1 style="color: white;">{% trans "Contact Us" %}</h1>
+        </div>
+
+    </div>
+
+<div id="main">
+
+   <div class="contact-detail-container" style="margin-top: 64px;">
+        <div class="contact-detail-item">
+            <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+            </div>
+            <h3>{% trans "Address" %}</h3>
+            <p>Yerevan Davit Anhaght 23/10 floor 5</p>
+            
+        </div>
+
+        <div class="contact-detail-item">
+            <div class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+            </svg>
+            </div>
+            <h3>{% trans "Contact" %}</h3>
+            <p>+374 33 40 44 40</p>
+        </div>
+
+        <div class="contact-detail-item">
+            <div class="icon-circle">
+            <img src="{% static 'img/mail2.svg' %}" />
+            </div>
+            <h3>{% trans "Email" %}</h3>
+            <p>info@agimpex.am</p>
+        </div>
+
+    </div>
+
+    <!--Contact section -->
+    <div class="section">
+
+        <div class="section-header">
+             <h1>{% trans "Message" %}</h1>
+        </div>
+
+
+        <form action="{% url 'website:send_message' %}" method="POST" enctype="multipart/form-data" class="contact-container">
+            {% csrf_token %}
+
+            <div class="input-row">
+                <input type="text" name="name" placeholder="{% trans 'Name' %}">
+                <input type="email" name="email" placeholder="{% trans 'Email Address' %}">
+            </div>
+
+            <input type="text" name="subject" placeholder="{% trans 'Subject' %}">
+
+            <textarea name="message" placeholder="{% trans 'Your Message' %}"></textarea>
+
+            <label for="pdf-upload" class="upload-container">
+                <span class="upload-text">{% trans 'Upload Files' %}</span>
+            </label>
+            
+
+            <p id="file-name" style="font-size: 13px; color: #555;"></p>
+
+           
+
+            <input id="pdf-upload" name="file" type="file" accept=".pdf" />
+
+            <button type="submit"  class="send-btn">{% trans "Send Message" %}</button>
+        </form>
+
+         <script>
+                const fileInput = document.getElementById('pdf-upload');
+                const fileNameDisplay = document.getElementById('file-name');
+
+                fileInput.addEventListener('change', function () {
+                    if (this.files.length > 0) {
+                        fileNameDisplay.textContent = this.files[0].name;
+                    } else {
+                        fileNameDisplay.textContent = 'send';
+                    }
+                });
+            </script>
+        
+    </div>
+    <div class="section">
+        <div>
+            <div id="map">
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3046.949050209317!2d44.52723591500024!3d40.21019627938956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x406aa2cbf97cd585%3A0x7d4bb64064b8a92c!2zMjcg1LHVptWh1b_VuNaC1anVtdWh1bYg1brVuNWy1bjVv9WhLCDUtdaA1ofVodW2LCDVgNWh1bXVodW91b_VodW2!5e0!3m2!1shy!2s!4v1654158544151!5m2!1shy!2s" 
+                width="100%" 
+                height="450px" 
+                style="border:0; margin: auto;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+
+
+
+</div>
+
+{% endblock %}

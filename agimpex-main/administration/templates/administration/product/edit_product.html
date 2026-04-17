@@ -1,0 +1,1109 @@
+{% extends "administration/admin_base.html" %}
+{% load static %}
+
+{% block title %} Admin: Edit Product {% endblock %}
+
+{% block styles %}
+<link type="text/css" href="{% static 'styles/admin_form.css' %}" rel="stylesheet" />
+<link type="text/css" href="{% static 'styles/table.css' %}" rel="stylesheet" />
+
+{% endblock %}
+
+{% block content %}
+<div class="form-page">
+    <div class="form-wrapper">
+    
+        <h2 class="page-title">Edit Product</h2>
+
+        {% if messages %}
+            <div class="messages-wrapper">
+                {% for message in messages %}
+                    <div class="alert-box alert-{{ message.tags }}">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        <form method="POST" enctype="multipart/form-data" id="productForm" class="product-form">
+            {% csrf_token %}
+
+            <!-- Product Main Details -->
+            <section class="form-card">
+                <div class="form-card-header">
+                    <h4>Product Main Details</h4>
+                </div>
+
+                <div class="form-card-body">
+
+                    <!-- Name + Category -->
+                    <div class="form-grid two-columns">
+                        <div class="form-group">
+                            <label for="{{ form.name.id_for_label }}">Name</label>
+                            {{ form.name }}
+                            {% if form.name.errors %}
+                                <div class="field-error">{{ form.name.errors }}</div>
+                            {% endif %}
+                        </div>
+
+                        <div class="form-group">
+                            <label for="{{ form.category.id_for_label }}">Category</label>
+                            {{ form.category }}
+                            {% if form.category.errors %}
+                                <div class="field-error">{{ form.category.errors }}</div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <!-- Translated Names -->
+                    <div class="form-grid two-columns">
+                        <div class="form-group">
+                            <label for="{{ form.name_hy.id_for_label }}">Name hy</label>
+                            {{ form.name_hy }}
+                            {% if form.name_hy.errors %}
+                                <div class="field-error">{{ form.name_hy.errors }}</div>
+                            {% endif %}
+                        </div>
+
+                        <div class="form-group">
+                            <label for="{{ form.name_ru.id_for_label }}">Name ru</label>
+                            {{ form.name_ru }}
+                            {% if form.name_ru.errors %}
+                                <div class="field-error">{{ form.name_ru.errors }}</div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <!-- Unit + Price -->
+                    <div class="form-grid two-columns">
+                        <div class="form-group">
+                            <label for="{{ form.unit_of_measure.id_for_label }}">Unit of Measure</label>
+                            {{ form.unit_of_measure }}
+                            {% if form.unit_of_measure.errors %}
+                                <div class="field-error">{{ form.unit_of_measure.errors }}</div>
+                            {% endif %}
+                        </div>
+
+                        <div class="form-group">
+                            <label for="{{ form.price.id_for_label }}">Price</label>
+                            {{ form.price }}
+                            {% if form.price.errors %}
+                                <div class="field-error">{{ form.price.errors }}</div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <!-- Old Price + Stock -->
+                    <div class="form-grid two-columns">
+                        <div class="form-group">
+                            <label for="{{ form.old_price.id_for_label }}">Old Price</label>
+                            {{ form.old_price }}
+                            {% if form.old_price.errors %}
+                                <div class="field-error">{{ form.old_price.errors }}</div>
+                            {% endif %}
+                        </div>
+
+                        <div class="form-group">
+                            <label for="{{ form.stock.id_for_label }}">Stock</label>
+                            {{ form.stock }}
+                            {% if form.stock.errors %}
+                                <div class="field-error">{{ form.stock.errors }}</div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <!-- Image Uploads -->
+                    <div class="image-upload-grid">
+
+                        <!-- Main Image -->
+                        <div class="image-upload-card">
+                            <label for="{{ form.image.id_for_label }}">Main Image</label>
+                            <div class="image-frame">
+                                <div class="image-preview-wrapper">
+                                    {% if form.instance.pk and form.instance.image %}
+                                        <img src="{{ form.instance.image.url }}" alt="Main Image Preview" id="preview-image" class="preview-image active">
+                                        <button type="button" class="delete-image-btn" id="delete-image">×</button>
+                                    {% else %}
+                                        <img src="" alt="Main Image Preview" id="preview-image" class="preview-image">
+                                        <button type="button" class="delete-image-btn hidden" id="delete-image">×</button>
+                                    {% endif %}
+
+                                    <div class="image-placeholder {% if form.instance.pk and form.instance.image %}hidden{% endif %}" id="placeholder-image">
+                                        <span>Click to upload</span>
+                                        <small>Main product image</small>
+                                    </div>
+                                </div>
+                                {{ form.image }}
+                                {% if form.image.errors %}
+                                    <div class="field-error">{{ form.image.errors }}</div>
+                                {% endif %}
+                            </div>
+                        </div>
+
+                        <!-- Thumbnail 1 -->
+                        <div class="image-upload-card">
+                            <label for="{{ form.thumbnail.id_for_label }}">Thumbnail 1</label>
+                            <div class="image-frame">
+                                <div class="image-preview-wrapper">
+                                    {% if form.instance.pk and form.instance.thumbnail %}
+                                        <img src="{{ form.instance.thumbnail.url }}" alt="Thumbnail 1 Preview" id="preview-thumbnail" class="preview-image active">
+                                        <button type="button" class="delete-image-btn" id="delete-thumbnail">×</button>
+                                    {% else %}
+                                        <img src="" alt="Thumbnail 1 Preview" id="preview-thumbnail" class="preview-image">
+                                        <button type="button" class="delete-image-btn hidden" id="delete-thumbnail">×</button>
+                                    {% endif %}
+
+                                    <div class="image-placeholder {% if form.instance.pk and form.instance.thumbnail %}hidden{% endif %}" id="placeholder-thumbnail">
+                                        <span>Click to upload</span>
+                                        <small>Thumbnail 1</small>
+                                    </div>
+                                </div>
+                                {{ form.thumbnail }}
+                                {% if form.thumbnail.errors %}
+                                    <div class="field-error">{{ form.thumbnail.errors }}</div>
+                                {% endif %}
+                            </div>
+                        </div>
+
+                        <!-- Thumbnail 2 -->
+                        <div class="image-upload-card">
+                            <label for="{{ form.thumbnail2.id_for_label }}">Thumbnail 2</label>
+                            <div class="image-frame">
+                                <div class="image-preview-wrapper">
+                                    {% if form.instance.pk and form.instance.thumbnail2 %}
+                                        <img src="{{ form.instance.thumbnail2.url }}" alt="Thumbnail 2 Preview" id="preview-thumbnail2" class="preview-image active">
+                                        <button type="button" class="delete-image-btn" id="delete-thumbnail2">×</button>
+                                    {% else %}
+                                        <img src="" alt="Thumbnail 2 Preview" id="preview-thumbnail2" class="preview-image">
+                                        <button type="button" class="delete-image-btn hidden" id="delete-thumbnail2">×</button>
+                                    {% endif %}
+
+                                    <div class="image-placeholder {% if form.instance.pk and form.instance.thumbnail2 %}hidden{% endif %}" id="placeholder-thumbnail2">
+                                        <span>Click to upload</span>
+                                        <small>Thumbnail 2</small>
+                                    </div>
+                                </div>
+                                {{ form.thumbnail2 }}
+                                {% if form.thumbnail2.errors %}
+                                    <div class="field-error">{{ form.thumbnail2.errors }}</div>
+                                {% endif %}
+                            </div>
+                        </div>
+
+                        <!-- Thumbnail 3 -->
+                        <div class="image-upload-card">
+                            <label for="{{ form.thumbnail3.id_for_label }}">Thumbnail 3</label>
+                            <div class="image-frame">
+                                <div class="image-preview-wrapper">
+                                    {% if form.instance.pk and form.instance.thumbnail3 %}
+                                        <img src="{{ form.instance.thumbnail3.url }}" alt="Thumbnail 3 Preview" id="preview-thumbnail3" class="preview-image active">
+                                        <button type="button" class="delete-image-btn" id="delete-thumbnail3">×</button>
+                                    {% else %}
+                                        <img src="" alt="Thumbnail 3 Preview" id="preview-thumbnail3" class="preview-image">
+                                        <button type="button" class="delete-image-btn hidden" id="delete-thumbnail3">×</button>
+                                    {% endif %}
+
+                                    <div class="image-placeholder {% if form.instance.pk and form.instance.thumbnail3 %}hidden{% endif %}" id="placeholder-thumbnail3">
+                                        <span>Click to upload</span>
+                                        <small>Thumbnail 3</small>
+                                    </div>
+                                </div>
+                                {{ form.thumbnail3 }}
+                                {% if form.thumbnail3.errors %}
+                                    <div class="field-error">{{ form.thumbnail3.errors }}</div>
+                                {% endif %}
+                            </div>
+                        </div>
+
+                    </div>
+
+        
+
+                    <!-- Description -->
+                    <div class="form-group">
+                        <label for="{{ form.description.id_for_label }}">Description</label>
+                        {{ form.description }}
+                        {% if form.description.errors %}
+                            <div class="field-error">{{ form.description.errors }}</div>
+                        {% endif %}
+                    </div>
+
+                    <div class="form-grid two-columns">
+                        <div class="form-group">
+                            <label for="{{ form.name_hy.id_for_label }}">Name hy</label>
+                            {{ form.description_hy }}
+                            {% if form.description_hy.errors %}
+                                <div class="field-error">{{ form.description_hy.errors }}</div>
+                            {% endif %}
+                        </div>
+
+                        <div class="form-group">
+                            <label for="{{ form.name_ru.id_for_label }}">Name ru</label>
+                            {{ form.description_ru }}
+                            {% if form.description_ru.errors %}
+                                <div class="field-error">{{ form.description_ru.errors }}</div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <!-- Available -->
+                    <div class="checkbox-group">
+                        {{ form.available }}
+                        <label for="{{ form.available.id_for_label }}">Available</label>
+                        {% if form.available.errors %}
+                            <div class="field-error">{{ form.available.errors }}</div>
+                        {% endif %}
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Product Properties -->
+            <!-- Product Properties -->
+<section class="form-card">
+
+    <div class="form-card-header">
+        <h4>1. Add Product Properties(Columns)</h4>
+        
+    </div>
+
+    <div class="form-card-body">
+
+        <div id="propertyInputsContainer" style="display: flex; flex-wrap: wrap; gap: 10px;">
+        </div>
+
+        <button type="button" class="btn btn-primary" id="addPropertyBtn" style="margin-top: 22px;">+ Add Column</button>
+    </div>
+
+</section>
+
+<section class="form-card">
+    <div class="form-card-header">
+        <h4>2. Pricing Table</h4>
+        
+    </div>
+    <div class="form-card-body" style="overflow-x: auto;">
+        <table id="pricingTable" class="modern-table">
+            <thead>
+                <tr id="tableHeader">
+                    <th>Price (AMD)</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody">
+            </tbody>
+
+        </table>
+        <button type="button" class="btn btn-success" id="addRowBtn" disabled style="margin-top: 22px;">+ Add Pricing Row</button>
+    </div>
+
+</section>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-success">Update Product</button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<!-- Product Properties Script -->
+
+{{ existing_pricing_data|json_script:"existingPricingData" }}
+
+
+<!-- Image Preview Script -->
+<script>
+function setupImagePreview(inputId, previewId, placeholderId, deleteBtnId) {
+    const input = document.getElementById(inputId);
+    const preview = document.getElementById(previewId);
+    const placeholder = document.getElementById(placeholderId);
+    const deleteBtn = document.getElementById(deleteBtnId);
+
+    if (!input || !preview || !placeholder) return;
+
+    // Show preview when file is selected
+    input.addEventListener('change', function () {
+        const file = this.files && this.files[0];
+
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                preview.src = e.target.result;
+                preview.classList.add('active');
+                placeholder.classList.add('hidden');
+                if (deleteBtn) deleteBtn.classList.remove('hidden');
+            };
+            reader.readAsDataURL(file);
+        } else {
+            // If cleared
+            preview.src = '';
+            preview.classList.remove('active');
+            placeholder.classList.remove('hidden');
+            if (deleteBtn) deleteBtn.classList.add('hidden');
+        }
+    });
+
+    // Delete button logic
+    if (deleteBtn) {
+        deleteBtn.addEventListener('click', function () {
+            preview.src = '';
+            preview.classList.remove('active');
+            placeholder.classList.remove('hidden');
+            deleteBtn.classList.add('hidden');
+            input.value = '';  // Clear the input so Django treats it as removed
+        });
+    }
+}
+
+// Initialize all previews
+document.addEventListener('DOMContentLoaded', function () {
+    setupImagePreview('{{ form.image.id_for_label }}', 'preview-image', 'placeholder-image', 'delete-image');
+    setupImagePreview('{{ form.thumbnail.id_for_label }}', 'preview-thumbnail', 'placeholder-thumbnail', 'delete-thumbnail');
+    setupImagePreview('{{ form.thumbnail2.id_for_label }}', 'preview-thumbnail2', 'placeholder-thumbnail2', 'delete-thumbnail2');
+    setupImagePreview('{{ form.thumbnail3.id_for_label }}', 'preview-thumbnail3', 'placeholder-thumbnail3', 'delete-thumbnail3');
+});
+</script>
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    const propertyContainer = document.getElementById('propertyInputsContainer');
+    const tableHeader = document.getElementById('tableHeader');
+    const tableBody = document.getElementById('tableBody');
+    const addPropertyBtn = document.getElementById('addPropertyBtn');
+    const addRowBtn = document.getElementById('addRowBtn');
+
+    let properties = [];
+
+    let existingData = JSON.parse(
+        document.getElementById('existingPricingData')?.textContent || '{}'
+    );
+
+    // =========================
+    // PROPERTY INPUT
+    // =========================
+    function createPropertyInput(prop = { en: '', hy: '', ru: '' }) {
+
+        const index = properties.length;
+
+        const wrapper = document.createElement('div');
+        wrapper.className = 'property-input-wrapper';
+
+        const row = document.createElement('div');
+        row.style.display = 'flex';
+        row.style.gap = '8px';
+
+        const fields = [
+            { lang: 'en', placeholder: 'Name (EN)' },
+            { lang: 'hy', placeholder: 'Name (HY)' },
+            { lang: 'ru', placeholder: 'Name (RU)' }
+        ];
+
+        const data = {
+            en: prop.en || '',
+            hy: prop.hy || '',
+            ru: prop.ru || ''
+        };
+
+        fields.forEach(f => {
+            const input = document.createElement('input');
+            input.type = 'text';
+
+            // 🔥 IMPORTANT: structured naming
+            input.name = `properties[${index}][${f.lang}]`;
+
+            input.className = 'custom-input';
+            input.placeholder = f.placeholder;
+            input.value = data[f.lang];
+
+            input.addEventListener('input', () => {
+                const idx = Array.from(propertyContainer.children).indexOf(wrapper);
+                properties[idx][f.lang] = input.value;
+                updateTable();
+            });
+
+            row.appendChild(input);
+        });
+
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.innerHTML = '&times;';
+        removeBtn.className = 'btn btn-danger btn-sm';
+
+        removeBtn.addEventListener('click', () => {
+            const idx = Array.from(propertyContainer.children).indexOf(wrapper);
+            properties.splice(idx, 1);
+            wrapper.remove();
+            refreshPropertyNames();
+            updateTable();
+        });
+
+        row.appendChild(removeBtn);
+        wrapper.appendChild(row);
+        propertyContainer.appendChild(wrapper);
+
+        properties.push(data);
+        updateTable();
+    }
+
+    // FIX indexes after delete
+    function refreshPropertyNames() {
+        const wrappers = propertyContainer.querySelectorAll('.property-input-wrapper');
+
+        wrappers.forEach((wrapper, index) => {
+            const inputs = wrapper.querySelectorAll('input');
+
+            inputs.forEach(input => {
+                const lang = input.name.match(/\]\[(.*?)\]/)[1];
+                input.name = `properties[${index}][${lang}]`;
+            });
+        });
+    }
+
+    // =========================
+    // ROW
+    // =========================
+    function createPricingRow(values = [], price = '') {
+
+        const row = document.createElement('tr');
+
+        const indexTd = document.createElement('td');
+        indexTd.className = 'row-index';
+        row.appendChild(indexTd);
+
+        properties.forEach((_, i) => {
+            const td = document.createElement('td');
+            td.innerHTML = `
+                <input type="text"
+                    name="row_val_${i}[]"
+                    class="custom-input"
+                    value="${values[i] || ''}">
+            `;
+            row.appendChild(td);
+        });
+
+        const priceTd = document.createElement('td');
+        priceTd.innerHTML = `
+            <input type="number"
+                name="row_price[]"
+                class="custom-input"
+                value="${price}">
+        `;
+        row.appendChild(priceTd);
+
+        const actionTd = document.createElement('td');
+        actionTd.innerHTML = `
+            <button type="button" class="btn btn-danger btn-sm remove-row-btn">
+                Remove
+            </button>`;
+        row.appendChild(actionTd);
+
+        tableBody.appendChild(row);
+    }
+
+    // =========================
+    // TABLE UPDATE
+    // =========================
+    function updateTable() {
+
+        tableHeader.innerHTML = `<th>#</th>`;
+
+        properties.forEach((p, i) => {
+            tableHeader.innerHTML += `<th>${p.en || 'Property ' + (i + 1)}</th>`;
+        });
+
+        tableHeader.innerHTML += `<th>Price</th><th>Action</th>`;
+
+        tableBody.querySelectorAll('tr').forEach(row => {
+
+            const inputs = Array.from(row.querySelectorAll('input'));
+            const oldValues = inputs.slice(0, -1).map(i => i.value);
+            const oldPrice = inputs[inputs.length - 1]?.value || '';
+
+            row.innerHTML = '';
+
+            const indexTd = document.createElement('td');
+            indexTd.className = 'row-index';
+            row.appendChild(indexTd);
+
+            properties.forEach((_, i) => {
+                const td = document.createElement('td');
+                td.innerHTML = `
+                    <input type="text"
+                        name="row_val_${i}[]"
+                        class="custom-input"
+                        value="${oldValues[i] || ''}">
+                `;
+                row.appendChild(td);
+            });
+
+            const priceTd = document.createElement('td');
+            priceTd.innerHTML = `
+                <input type="number"
+                    name="row_price[]"
+                    class="custom-input"
+                    value="${oldPrice}">
+            `;
+            row.appendChild(priceTd);
+
+            const actionTd = document.createElement('td');
+            actionTd.innerHTML = `
+                <button type="button" class="btn btn-danger btn-sm remove-row-btn">
+                    Remove
+                </button>`;
+            row.appendChild(actionTd);
+        });
+
+        tableBody.querySelectorAll('tr').forEach((r, i) => {
+            r.querySelector('.row-index').textContent = i + 1;
+        });
+
+        addRowBtn.disabled = properties.length === 0;
+    }
+
+    // =========================
+    // EVENTS
+    // =========================
+    addPropertyBtn.addEventListener('click', () => {
+        createPropertyInput({ en: '', hy: '', ru: '' });
+    });
+
+    addRowBtn.addEventListener('click', () => {
+        createPricingRow();
+    });
+
+    tableBody.addEventListener('click', (e) => {
+        if (e.target.classList.contains('remove-row-btn')) {
+            e.target.closest('tr').remove();
+            updateTable();
+        }
+    });
+
+    // =========================
+    // INIT (EDIT + CREATE)
+    // =========================
+    function init() {
+
+        (existingData.properties || []).forEach(p => {
+            createPropertyInput(p);
+        });
+
+        (existingData.rows || []).forEach(r => {
+            createPricingRow(r.values || [], r.price || '');
+        });
+    }
+
+    init();
+
+});
+</script>
+
+
+
+<!-- <script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    const propertyContainer = document.getElementById('propertyInputsContainer');
+    const tableHeader = document.getElementById('tableHeader');
+    const tableBody = document.getElementById('tableBody');
+    const addPropertyBtn = document.getElementById('addPropertyBtn');
+    const addRowBtn = document.getElementById('addRowBtn');
+
+    let properties = []; // [{en, hy, ru}]
+
+    let existingData = JSON.parse(
+        document.getElementById('existingPricingData')?.textContent || '{}'
+    );
+
+    // =========================
+    // PROPERTY INPUT (MULTILANG)
+    // =========================
+    function createPropertyInput(prop = { en: '', hy: '', ru: '' }) {
+
+        const wrapper = document.createElement('div');
+        wrapper.className = 'property-input-wrapper';
+
+        const row = document.createElement('div');
+        row.style.display = 'flex';
+        row.style.gap = '8px';
+
+        const fields = [
+            { lang: 'en', placeholder: 'Name (EN)' },
+            { lang: 'hy', placeholder: 'Name (HY)' },
+            { lang: 'ru', placeholder: 'Name (RU)' }
+        ];
+
+        const propObj = { en: prop.en || '', hy: prop.hy || '', ru: prop.ru || '' };
+
+        fields.forEach(f => {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.name = `property_name_${f.lang}[]`;
+            input.className = 'custom-input';
+            input.placeholder = f.placeholder;
+            input.value = propObj[f.lang];
+
+            input.addEventListener('input', () => {
+                const idx = Array.from(propertyContainer.children).indexOf(wrapper);
+                properties[idx][f.lang] = input.value;
+                updateTable();
+            });
+
+            row.appendChild(input);
+        });
+
+        // remove button
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.innerHTML = '&times;';
+        removeBtn.className = 'btn btn-danger btn-sm';
+        removeBtn.style = "width:40px;height:40px;padding:0;";
+
+        removeBtn.addEventListener('click', () => {
+            const idx = Array.from(propertyContainer.children).indexOf(wrapper);
+            properties.splice(idx, 1);
+            wrapper.remove();
+            updateTable();
+        });
+
+        row.appendChild(removeBtn);
+        wrapper.appendChild(row);
+        propertyContainer.appendChild(wrapper);
+
+        properties.push(propObj);
+        updateTable();
+    }
+
+    // =========================
+    // ROW CREATION
+    // =========================
+    function createPricingRow(values = [], price = '') {
+
+        const row = document.createElement('tr');
+
+        const indexTd = document.createElement('td');
+        indexTd.className = 'row-index';
+        indexTd.textContent = tableBody.children.length + 1;
+        row.appendChild(indexTd);
+
+        properties.forEach((_, i) => {
+            const td = document.createElement('td');
+            td.innerHTML = `
+                <input type="text"
+                    name="row_val_${i}[]"
+                    class="custom-input"
+                    value="${values[i] || ''}">
+            `;
+            row.appendChild(td);
+        });
+
+        const priceTd = document.createElement('td');
+        priceTd.innerHTML = `
+            <input type="number"
+                name="row_price[]"
+                class="custom-input"
+                value="${price}">
+        `;
+        row.appendChild(priceTd);
+
+        const actionTd = document.createElement('td');
+        actionTd.innerHTML = `
+            <button type="button" class="btn btn-danger btn-sm remove-row-btn">
+                Remove
+            </button>`;
+        row.appendChild(actionTd);
+
+        tableBody.appendChild(row);
+    }
+
+    // =========================
+    // UPDATE TABLE STRUCTURE
+    // =========================
+    function updateTable() {
+
+        // HEADER
+        tableHeader.innerHTML = `<th>#</th>`;
+
+        properties.forEach((p, i) => {
+            tableHeader.innerHTML += `
+                <th>${p.en || 'Property ' + (i + 1)}</th>
+            `;
+        });
+
+        tableHeader.innerHTML += `
+            <th>Price (AMD)</th>
+            <th>Action</th>
+        `;
+
+        // rebuild rows safely (preserve values)
+        tableBody.querySelectorAll('tr').forEach((row) => {
+
+            const oldInputs = Array.from(row.querySelectorAll('input'));
+            const oldValues = oldInputs.slice(0, -1).map(i => i.value);
+            const oldPrice = oldInputs[oldInputs.length - 1]?.value || '';
+
+            row.innerHTML = '';
+
+            const indexTd = document.createElement('td');
+            indexTd.className = 'row-index';
+            row.appendChild(indexTd);
+
+            properties.forEach((_, i) => {
+                const td = document.createElement('td');
+                td.innerHTML = `
+                    <input type="text"
+                        name="row_val_${i}[]"
+                        class="custom-input"
+                        value="${oldValues[i] || ''}">
+                `;
+                row.appendChild(td);
+            });
+
+            const priceTd = document.createElement('td');
+            priceTd.innerHTML = `
+                <input type="number"
+                    name="row_price[]"
+                    class="custom-input"
+                    value="${oldPrice}">
+            `;
+            row.appendChild(priceTd);
+
+            const actionTd = document.createElement('td');
+            actionTd.innerHTML = `
+                <button type="button"
+                    class="btn btn-danger btn-sm remove-row-btn">
+                    Remove
+                </button>`;
+            row.appendChild(actionTd);
+        });
+
+        // reindex
+        tableBody.querySelectorAll('tr').forEach((r, i) => {
+            r.querySelector('.row-index').textContent = i + 1;
+        });
+
+        addRowBtn.disabled = properties.length === 0;
+    }
+
+    // =========================
+    // EVENTS
+    // =========================
+    addPropertyBtn.addEventListener('click', () => {
+        createPropertyInput({ en: '', hy: '', ru: '' });
+    });
+
+    addRowBtn.addEventListener('click', () => {
+        createPricingRow();
+    });
+
+    tableBody.addEventListener('click', (e) => {
+        if (e.target.classList.contains('remove-row-btn')) {
+            e.target.closest('tr').remove();
+            updateTable();
+        }
+    });
+
+    // =========================
+    // INIT (EDIT MODE)
+    // =========================
+    function init() {
+
+        (existingData.properties || []).forEach(p => {
+            createPropertyInput({
+                en: p.en || '',
+                hy: p.hy || '',
+                ru: p.ru || ''
+            });
+        });
+
+        (existingData.rows || []).forEach(r => {
+            createPricingRow(r.values || [], r.price || '');
+        });
+    }
+
+    init();
+
+});
+</script> -->
+
+
+
+
+
+
+
+
+{% comment %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const propertyContainer = document.getElementById('propertyInputsContainer');
+    const tableHeader = document.getElementById('tableHeader');
+    const tableBody = document.getElementById('tableBody');
+    const addPropertyBtn = document.getElementById('addPropertyBtn');
+    const addRowBtn = document.getElementById('addRowBtn');
+
+    let properties = [];
+
+    // Load existing data from Django
+    let existingData = { properties: [], rows: [] };
+    const existingDataElement = document.getElementById('existingPricingData');
+    if (existingDataElement) {
+        existingData = JSON.parse(existingDataElement.textContent);
+    }
+
+    function reindexRows() {
+        const rows = tableBody.querySelectorAll('tr');
+        rows.forEach((row, idx) => {
+            const indexCell = row.querySelector('td.row-index');
+            if (indexCell) {
+                indexCell.textContent = idx + 1;
+            }
+        });
+    }
+
+    function reindexRowInputs() {
+        const rows = tableBody.querySelectorAll('tr');
+
+        rows.forEach(row => {
+            const cells = row.querySelectorAll('td');
+
+            properties.forEach((prop, index) => {
+                const input = cells[index + 1]?.querySelector('input');
+                if (input) {
+                    input.name = `row_val_${index}[]`;
+                }
+            });
+        });
+    }
+
+    function updateTableStructure() {
+        tableHeader.innerHTML = '';
+
+        // Index header
+        const indexTh = document.createElement('th');
+        indexTh.textContent = '#';
+        tableHeader.appendChild(indexTh);
+
+        // Dynamic property headers
+        properties.forEach((prop, index) => {
+            const th = document.createElement('th');
+            const propName = prop || `Property ${index + 1}`;
+            th.textContent = propName;
+            tableHeader.appendChild(th);
+        });
+
+        // Price header
+        const priceTh = document.createElement('th');
+        priceTh.textContent = 'Price (AMD)';
+        tableHeader.appendChild(priceTh);
+
+        // Action header
+        const actionTh = document.createElement('th');
+        actionTh.textContent = 'Action';
+        tableHeader.appendChild(actionTh);
+
+        // Fix existing rows structure if columns changed
+        const rows = tableBody.querySelectorAll('tr');
+        rows.forEach(row => {
+            let cells = row.querySelectorAll('td');
+
+            // Remove extra property cells
+            while (cells.length > properties.length + 3) {
+                row.removeChild(cells[cells.length - 3]);
+                cells = row.querySelectorAll('td');
+            }
+
+            // Add missing property cells
+            while (cells.length < properties.length + 3) {
+                const td = document.createElement('td');
+                td.innerHTML = `<input type="text" class="custom-input" required placeholder="Value...">`;
+
+                const priceCell = cells[cells.length - 2];
+                row.insertBefore(td, priceCell);
+
+                cells = row.querySelectorAll('td');
+            }
+
+            // Update property cells labels and names
+            properties.forEach((prop, index) => {
+                const td = cells[index + 1];
+                if (td) {
+                    td.setAttribute('data-label', prop || `Property ${index + 1}`);
+                    const input = td.querySelector('input');
+                    if (input) {
+                        input.name = `row_val_${index}[]`;
+                    }
+                }
+            });
+
+            // Update price/action labels
+            const priceCell = cells[properties.length + 1];
+            const actionCell = cells[properties.length + 2];
+
+            if (priceCell) priceCell.setAttribute('data-label', 'Price (AMD)');
+            if (actionCell) actionCell.setAttribute('data-label', 'Action');
+        });
+
+        addRowBtn.disabled = properties.length === 0;
+
+        if (properties.length === 0) {
+            tableBody.innerHTML = '';
+        }
+    }
+
+    function createPropertyInput(value = '') {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'property-input-wrapper';
+
+        const input = document.createElement('input');
+        input.type = 'text';
+        input.name = 'property_names[]';
+        input.className = 'custom-input';
+        input.placeholder = 'Property Name';
+        input.required = true;
+        input.value = value;
+
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.innerHTML = '&times;';
+        removeBtn.className = 'btn btn-danger btn-sm';
+        removeBtn.style = "width:40px; height: 40px; padding:0; margin-left:4px;";
+
+        input.addEventListener('input', () => {
+            const allInputs = Array.from(propertyContainer.querySelectorAll('input[name="property_names[]"]'));
+            const idx = allInputs.indexOf(input);
+            properties[idx] = input.value;
+            updateTableStructure();
+        });
+
+        removeBtn.addEventListener('click', () => {
+            const allInputs = Array.from(propertyContainer.querySelectorAll('input[name="property_names[]"]'));
+            const idx = allInputs.indexOf(input);
+
+            properties.splice(idx, 1);
+
+            // Remove matching column from all rows
+            const rows = tableBody.querySelectorAll('tr');
+            rows.forEach(row => {
+                const cells = row.querySelectorAll('td');
+                const targetCell = cells[idx + 1]; // +1 because first td is row index
+                if (targetCell) {
+                    targetCell.remove();
+                }
+            });
+
+            wrapper.remove();
+
+            updateTableStructure();
+            reindexRowInputs();
+        });
+
+        wrapper.appendChild(input);
+        wrapper.appendChild(removeBtn);
+        propertyContainer.appendChild(wrapper);
+
+        properties.push(value);
+        updateTableStructure();
+    }
+
+    function createPricingRow(values = [], price = '') {
+        const row = document.createElement('tr');
+
+        // Index
+        const indexTd = document.createElement('td');
+        indexTd.className = "row-index";
+        indexTd.setAttribute('data-label', 'ID');
+        indexTd.textContent = tableBody.children.length + 1;
+        row.appendChild(indexTd);
+
+        // Property cells
+        properties.forEach((prop, index) => {
+            const td = document.createElement('td');
+            td.setAttribute('data-label', prop || `Property ${index + 1}`);
+            td.innerHTML = `
+                <input 
+                    type="text" 
+                    name="row_val_${index}[]" 
+                    class="custom-input" 
+                    required 
+                    placeholder="Value..."
+                    value="${values[index] || ''}"
+                >
+            `;
+            row.appendChild(td);
+        });
+
+        // Price
+        const priceTd = document.createElement('td');
+        priceTd.setAttribute('data-label', 'Price (AMD)');
+        priceTd.innerHTML = `
+            <input 
+                type="number" 
+                step="0.01" 
+                name="row_price[]" 
+                class="custom-input" 
+                required 
+                placeholder="0.00"
+                value="${price}"
+            >
+        `;
+        row.appendChild(priceTd);
+
+        // Action
+        const actionTd = document.createElement('td');
+        actionTd.setAttribute('data-label', 'Action');
+        actionTd.innerHTML = `<button type="button" class="btn btn-danger btn-sm remove-row-btn">Remove</button>`;
+        row.appendChild(actionTd);
+
+        tableBody.appendChild(row);
+    }
+
+    // Add new property manually
+    addPropertyBtn.addEventListener('click', function () {
+        createPropertyInput('');
+    });
+
+    // Add new row manually
+    addRowBtn.addEventListener('click', function () {
+        createPricingRow();
+    });
+
+    // Remove row
+    tableBody.addEventListener('click', function (e) {
+        if (e.target.classList.contains('remove-row-btn')) {
+            e.target.closest('tr').remove();
+            reindexRows();
+        }
+    });
+
+    // =========================
+    // PRELOAD EXISTING EDIT DATA
+    // =========================
+    if (existingData.properties && existingData.properties.length > 0) {
+        existingData.properties.forEach(propName => {
+            createPropertyInput(propName);
+        });
+
+        if (existingData.rows && existingData.rows.length > 0) {
+            existingData.rows.forEach(row => {
+                createPricingRow(row.values || [], row.price || '');
+            });
+        }
+    } else {
+        updateTableStructure();
+    }
+});
+</script>
+{% endcomment %}
+
+
+
+{% endblock %}
+
+
+
+

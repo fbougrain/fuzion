@@ -1,0 +1,782 @@
+# Copyright (C) 2026 AGIMPEX
+# This file is distributed under the same license as the PACKAGE package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-13 04:07+0100\n"
+"PO-Revision-Date: 2026-04-11 10:37+0000\n"
+"Last-Translator:   <>\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Translated-Using: django-rosetta 0.10.3\n"
+
+#: administration/templates/administration/admin_base.html:28
+msgid "Agimpex"
+msgstr "Агимпекс"
+
+#: administration/templates/administration/admin_base.html:35
+#: administration/templates/administration/admin_base.html:87
+msgid "Dashboard"
+msgstr "Панель управления"
+
+#: administration/templates/administration/admin_base.html:40
+#: administration/templates/administration/users/user_details.html:21
+msgid "Profile"
+msgstr "Профиль"
+
+#: administration/templates/administration/admin_base.html:47
+#: administration/templates/administration/administration_dashboard.html:79
+#: administration/templates/administration/order/order_list.html:14
+msgid "Orders"
+msgstr "Заказы"
+
+#: administration/templates/administration/admin_base.html:52
+msgid "Products"
+msgstr "Товары"
+
+#: administration/templates/administration/admin_base.html:58
+msgid "Category"
+msgstr "Категория"
+
+#: administration/templates/administration/admin_base.html:71
+msgid "Units of Measure"
+msgstr "Единицы измерения"
+
+#: administration/templates/administration/admin_base.html:76
+msgid "Subscribers"
+msgstr "Подписчики"
+
+#: administration/templates/administration/admin_base.html:86
+msgid "Aglmpex / Dashboard"
+msgstr "Aglmpex / Панель управления"
+
+#: administration/templates/administration/admin_base.html:129
+msgid "☰"
+msgstr "☰"
+
+#: administration/templates/administration/admin_base.html:135
+msgid "Sign Out"
+msgstr "Выйти"
+
+#: administration/templates/administration/administration_dashboard.html:4
+msgid "Admin: Dashboard"
+msgstr "Панель управления"
+
+#: administration/templates/administration/administration_dashboard.html:11
+msgid "Today's Money"
+msgstr "Сегодняшний доход"
+
+#: administration/templates/administration/administration_dashboard.html:21
+msgid "Today's Orders"
+msgstr "Заказы за сегодня"
+
+#: administration/templates/administration/administration_dashboard.html:31
+msgid "App Products"
+msgstr "Товары приложения"
+
+#: administration/templates/administration/administration_dashboard.html:41
+#: administration/templates/administration/administration_dashboard.html:71
+msgid "Sales"
+msgstr "Продажи"
+
+#: administration/templates/administration/administration_dashboard.html:58
+msgid "Active Orders"
+msgstr "Активные заказы"
+
+#: administration/templates/administration/administration_dashboard.html:59
+msgid "than last week"
+msgstr "чем на прошлой неделе"
+
+#: administration/templates/administration/administration_dashboard.html:63
+msgid "Users"
+msgstr "Пользователи"
+
+#: administration/templates/administration/administration_dashboard.html:87
+msgid "Items"
+msgstr "Товары"
+
+#: administration/templates/administration/administration_dashboard.html:99
+msgid "Sales overview"
+msgstr "Обзор продаж"
+
+#: administration/templates/administration/administration_dashboard.html:100
+msgid "more in 2021"
+msgstr "больше в 2021 году"
+
+#: administration/templates/administration/administration_dashboard.html:139
+msgid "Apr"
+msgstr "Апр"
+
+#: administration/templates/administration/administration_dashboard.html:140
+msgid "May"
+msgstr "Май"
+
+#: administration/templates/administration/administration_dashboard.html:141
+msgid "Jun"
+msgstr "Июн"
+
+#: administration/templates/administration/administration_dashboard.html:142
+msgid "Jul"
+msgstr "Июл"
+
+#: administration/templates/administration/administration_dashboard.html:143
+msgid "Aug"
+msgstr "Авг"
+
+#: administration/templates/administration/administration_dashboard.html:144
+msgid "Sep"
+msgstr "Сен"
+
+#: administration/templates/administration/administration_dashboard.html:145
+msgid "Oct"
+msgstr "Окт"
+
+#: administration/templates/administration/administration_dashboard.html:146
+msgid "Nov"
+msgstr "Ноя"
+
+#: administration/templates/administration/administration_dashboard.html:147
+msgid "Dec"
+msgstr "Дек"
+
+#: administration/templates/administration/category/edit_category.html:14
+msgid "Edit Category"
+msgstr "Редактировать категорию"
+
+#: administration/templates/administration/order/order_list.html:21
+#: administration/templates/administration/order/order_list.html:32
+#: administration/templates/administration/users/user_details.html:43
+#: website/templates/website/contact.html:46
+msgid "Email"
+msgstr "Эл. почта"
+
+#: administration/templates/administration/order/order_list.html:22
+#: administration/templates/administration/order/order_list.html:33
+msgid "Desc"
+msgstr "Описание"
+
+#: administration/templates/administration/order/order_list.html:23
+#: administration/templates/administration/order/order_list.html:34
+msgid "Created"
+msgstr "Дата создания"
+
+#: administration/templates/administration/order/order_list.html:24
+#: administration/templates/administration/order/order_list.html:35
+msgid "Price"
+msgstr "Цена"
+
+#: administration/templates/administration/order/order_list.html:25
+#: administration/templates/administration/order/order_list.html:36
+msgid "Paid"
+msgstr "Оплачено"
+
+#: administration/templates/administration/order/order_list.html:26
+msgid "Actions"
+msgstr "Действия"
+
+#: administration/templates/administration/order/order_list.html:38
+msgid "Action"
+msgstr "Действие"
+
+#: administration/templates/administration/order/order_list.html:49
+msgid "Delete Order"
+msgstr "Удалить заказ"
+
+#: administration/templates/administration/order/order_list.html:50
+msgid "Delete"
+msgstr "Удалить"
+
+#: administration/templates/administration/order/order_list.html:59
+msgid "There are no orders here"
+msgstr "Здесь нет заказов"
+
+#: administration/templates/administration/users/user_details.html:27
+msgid "CEO / Co-Founder"
+msgstr "Генеральный директор / Соучредитель"
+
+#: administration/templates/administration/users/user_details.html:33
+msgid "Profile Information"
+msgstr "Информация профиля"
+
+#: administration/templates/administration/users/user_details.html:38
+msgid "Full Name"
+msgstr "Полное имя"
+
+#: administration/templates/administration/users/user_details.html:48
+#: website/templates/website/website_base.html:339
+msgid "Phone"
+msgstr "Телефон"
+
+#: administration/templates/administration/users/user_details.html:53
+#: administration/templates/administration/users/user_details.html:54
+msgid "Location"
+msgstr "Местоположение"
+
+#: administration/templates/administration/users/user_details.html:58
+msgid "About Me"
+msgstr "Обо мне"
+
+#: administration/templates/administration/users/user_details.html:59
+msgid "Say something about yourself"
+msgstr "Расскажите что-нибудь о себе"
+
+#: administration/templates/administration/users/user_details.html:64
+msgid "SAVE CHANGES"
+msgstr "СОХРАНИТЬ ИЗМЕНЕНИЯ"
+
+#: cart/templates/cart/detail.html:5 cart/templates/cart/detail.html:19
+#: shop/templates/shop/product/favorite_list.html:16
+msgid "Your shopping cart"
+msgstr "Ваша корзина"
+
+#: cart/templates/cart/detail.html:17
+#: website/templates/website/website_base.html:239
+msgid "Cart"
+msgstr "Корзина"
+
+#: cart/templates/cart/detail.html:21
+#: shop/templates/shop/product/favorite_list.html:18
+msgid "item"
+msgstr "товар"
+
+#: cart/templates/cart/detail.html:94 static/styles/cart_artifact.html:264
+msgid "Order Summary"
+msgstr "Сводка заказа"
+
+#: cart/templates/cart/detail.html:104 static/styles/cart_artifact.html:273
+msgid "Total"
+msgstr "Итого"
+
+#: cart/templates/cart/detail.html:110
+msgid "Place order"
+msgstr "Оформить заказ"
+
+#: cart/templates/cart/detail.html:114 cart/templates/cart/detail.html:127
+#: orders/templates/orders/order/created.html:20
+#: shop/templates/shop/product/favorite_list.html:104
+#: static/styles/cart_artifact.html:259 static/styles/cart_artifact.html:297
+#: website/templates/website/construction.html:122
+#: website/templates/website/search.html:90
+msgid "Continue shopping"
+msgstr "Продолжить покупки"
+
+#: cart/templates/cart/detail.html:125 static/styles/cart_artifact.html:295
+msgid "Your cart is empty."
+msgstr "Ваша корзина пуста."
+
+#: orders/templates/orders/order/created.html:16
+msgid ""
+" Your order has been successfully completed. Your Tracking code has been "
+"sent to "
+msgstr "Ваш заказ успешно оформлен. Код отслеживания был отправлен на "
+
+#: shop/templates/shop/product/detail.html:118
+msgid "Select"
+msgstr ""
+
+#: shop/templates/shop/product/detail.html:153
+#: shop/templates/shop/product/favorite_list.html:80
+#: shop/templates/shop/product/list.html:162
+#: website/templates/website/construction.html:98
+#: website/templates/website/discount.html:122
+#: website/templates/website/index.html:279
+#: website/templates/website/index.html:394
+#: website/templates/website/natural_stones.html:133
+msgid "dram"
+msgstr "драм"
+
+#: shop/templates/shop/product/favorite_list.html:14
+msgid "My favourites"
+msgstr "Мои избранные"
+
+#: shop/templates/shop/product/favorite_list.html:102
+msgid "There are no favourite products here"
+msgstr "Здесь нет избранных товаров"
+
+#: shop/templates/shop/product/list.html:22
+#: shop/templates/shop/product/list.html:47
+#: shop/templates/shop/product/list.html:70
+#: website/templates/website/discount.html:18
+msgid "Product Categories"
+msgstr "Категории товаров"
+
+#: shop/templates/shop/product/list.html:180
+#: website/templates/website/discount.html:138
+#: website/templates/website/natural_stones.html:172
+msgid "There are no products here"
+msgstr "Здесь нет товаров"
+
+#: static/styles/cart_artifact.html:277
+msgid " Place order "
+msgstr "Оформить заказ"
+
+#: website/templates/website/construction.html:6
+msgid "Construction"
+msgstr "Строительство"
+
+#: website/templates/website/construction.html:29
+#: website/templates/website/construction.html:120
+msgid "There are no construction here"
+msgstr "Здесь нет строительных объектов"
+
+#: website/templates/website/construction.html:36
+msgid "Happy shopping"
+msgstr "Приятных покупок!"
+
+#: website/templates/website/contact.html:11
+#: website/templates/website/website_base.html:337
+msgid "Contact Us"
+msgstr "Свяжитесь с нами"
+
+#: website/templates/website/contact.html:26
+msgid "Address"
+msgstr "Адрес"
+
+#: website/templates/website/contact.html:38
+#: website/templates/website/website_base.html:255
+#: website/templates/website/website_base.html:290
+msgid "Contact"
+msgstr "Контакт"
+
+#: website/templates/website/contact.html:56
+#: website/templates/website/index.html:618
+msgid "Message"
+msgstr "Сообщение"
+
+#: website/templates/website/contact.html:64
+#: website/templates/website/index.html:626
+msgid "Name"
+msgstr "Имя"
+
+#: website/templates/website/contact.html:65
+#: website/templates/website/index.html:627
+msgid "Email Address"
+msgstr "Эл. почта"
+
+#: website/templates/website/contact.html:68
+#: website/templates/website/index.html:630
+msgid "Subject"
+msgstr "Тема"
+
+#: website/templates/website/contact.html:70
+#: website/templates/website/index.html:632
+msgid "Your Message"
+msgstr "Ваше сообщение"
+
+#: website/templates/website/contact.html:73
+#: website/templates/website/index.html:635
+msgid "Upload Files"
+msgstr "Загрузить файлы"
+
+#: website/templates/website/contact.html:83
+#: website/templates/website/index.html:645
+msgid "Send Message"
+msgstr "Отправить сообщение"
+
+#: website/templates/website/discount.html:6
+#: website/templates/website/website_base.html:250
+#: website/templates/website/website_base.html:286
+msgid "Discount"
+msgstr "Скидка"
+
+#: website/templates/website/discount.html:27
+msgid "Construction Products"
+msgstr "Строительные изделия"
+
+#: website/templates/website/discount.html:35
+#: website/templates/website/index.html:204
+msgid "Polymer Materials"
+msgstr "Полимерные материалы"
+
+#: website/templates/website/discount.html:43
+msgid "Petrochemical Materials"
+msgstr "Полимерные материалы"
+
+#: website/templates/website/discount.html:51
+#: website/templates/website/index.html:196
+#: website/templates/website/index.html:427
+#: website/templates/website/natural_stones.html:6
+#: website/templates/website/website_base.html:189
+#: website/templates/website/website_base.html:253
+#: website/templates/website/website_base.html:288
+msgid "Natural Stones"
+msgstr "Натуральные камни"
+
+#: website/templates/website/index.html:6
+msgid "Home"
+msgstr "Главная"
+
+#: website/templates/website/index.html:94
+#: website/templates/website/index.html:341
+#: website/templates/website/index.html:432
+msgid "Previous"
+msgstr "Назад"
+
+#: website/templates/website/index.html:98
+#: website/templates/website/index.html:414
+#: website/templates/website/index.html:491
+msgid "Next"
+msgstr "Вперед"
+
+#: website/templates/website/index.html:106
+msgid "TOGETHER TOWARDS ONE GOAL"
+msgstr "ВМЕСТЕ К ОДНОЙ ЦЕЛИ"
+
+#: website/templates/website/index.html:107
+msgid "EVERYTHING ON ONE PLACE"
+msgstr "ВСЁ В ОДНОМ МЕСТЕ"
+
+#: website/templates/website/index.html:114
+msgid "NATURAL STONES MATERIALS"
+msgstr "МАТЕРИАЛЫ ИЗ НАТУРАЛЬНОГО КАМНЯ"
+
+#: website/templates/website/index.html:115
+msgid "WIDE RANGE OF PRODUCTS"
+msgstr "ШИРОКИЙ АССОРТИМЕНТ ПРОДУКЦИИ"
+
+#: website/templates/website/index.html:123
+msgid "CONSTRUCTION PRODUCTS"
+msgstr "СТРОИТЕЛЬНЫЕ ТОВАРЫ"
+
+#: website/templates/website/index.html:146
+msgid "Reliable Partner"
+msgstr "Надежный партнер"
+
+#: website/templates/website/index.html:153
+msgid "Specialized Team"
+msgstr "Специализированная команда"
+
+#: website/templates/website/index.html:160
+msgid "Quality Product Range"
+msgstr "Качественный ассортимент продукции"
+
+#: website/templates/website/index.html:167
+msgid "Fast and Reliable Delivery"
+msgstr "Быстрая и надежная доставка"
+
+#: website/templates/website/index.html:174
+msgid "Competitive Prices"
+msgstr "Конкурентные цены"
+
+#: website/templates/website/index.html:188
+msgid "Construction Materials"
+msgstr "Строительные материалы"
+
+#: website/templates/website/index.html:212
+msgid "Bituminous Materials"
+msgstr "Битумные материалы"
+
+#: website/templates/website/index.html:224
+msgid "Special offers"
+msgstr "Специальные предложения"
+
+#: website/templates/website/index.html:305
+#: website/templates/website/services.html:33
+msgid "About us"
+msgstr "О нас"
+
+#: website/templates/website/index.html:308
+msgid "AG IMPEX"
+msgstr "AG IMPEX"
+
+#: website/templates/website/index.html:309
+msgid ""
+" \n"
+"                    LLC was founded in 2018 with one clear goal: to become a "
+"reliable and long-term partner in the construction sector in Armenia.\n"
+"                "
+msgstr ""
+"                    ООО «ЭЙДЖИ ИМПЭКС» было основано в 2018 году с одной "
+"четкой целью: стать надежным и долгосрочным партнером в строительном секторе "
+"Армении.\n"
+"                "
+
+#: website/templates/website/index.html:313
+msgid ""
+"\n"
+"                    For more than 7 years, we have been providing the "
+"Armenian market with high-quality, certified construction goods at "
+"competitive prices through both import and wholesale/retail sales, \n"
+"                    satisfying the requirements of both large construction "
+"companies and individual customers.\n"
+"                "
+msgstr ""
+"\n"
+"                    Уже более 7 лет мы обеспечиваем армянский рынок "
+"высококачественными сертифицированными строительными товарами по выгодным "
+"ценам посредством импорта, а также оптовых и розничных продаж, \n"
+"                    удовлетворяя потребности как крупных строительных "
+"компаний, так и частных клиентов.\n"
+"                "
+
+#: website/templates/website/index.html:318
+msgid ""
+"\n"
+"                    Starting from 2026, \"AG IMPEX\" LLC is also entering "
+"the market with two new brands: Metals Holding and Prime Stone.\n"
+"                "
+msgstr ""
+"\n"
+"                    Начиная с 2026 года, ООО «ЭЙДЖИ ИМПЭКС» также выходит на "
+"рынок с двумя новыми брендами: Metals Holding и Prime Stone.\n"
+"                "
+
+#: website/templates/website/index.html:336
+#: website/templates/website/website_base.html:188
+#: website/templates/website/website_base.html:252
+#: website/templates/website/website_base.html:287
+msgid "Construction Goods"
+msgstr "Строительные товары"
+
+#: website/templates/website/index.html:504
+#: website/templates/website/services.html:6
+#: website/templates/website/website_base.html:254
+#: website/templates/website/website_base.html:289
+msgid "Services"
+msgstr "Услуги"
+
+#: website/templates/website/index.html:516
+#: website/templates/website/services.html:95
+msgid "Cargo Transportation"
+msgstr "Перевозка грузов"
+
+#: website/templates/website/index.html:550
+msgid " Import and sale of <br/> construction products "
+msgstr " Импорт и продажа <br/> строительной продукции "
+
+#: website/templates/website/index.html:565
+msgid "Bitumen Tanker"
+msgstr "Битумовоз"
+
+#: website/templates/website/index.html:576
+msgid "Our Partners"
+msgstr "Наши партнеры"
+
+#: website/templates/website/natural_stones.html:24
+msgid "Natural stone materials"
+msgstr "Материалы из натурального камня"
+
+#: website/templates/website/natural_stones.html:25
+msgid "Wide range of products"
+msgstr "Широкий ассортимент продукции"
+
+#: website/templates/website/natural_stones.html:40
+msgid "Crystal Marble"
+msgstr "Кристаллический мрамор"
+
+#: website/templates/website/natural_stones.html:45
+msgid "Marble"
+msgstr "Мрамор"
+
+#: website/templates/website/natural_stones.html:50
+msgid "Onyx"
+msgstr "Оникс"
+
+#: website/templates/website/natural_stones.html:55
+msgid "Granite"
+msgstr "Гранит"
+
+#: website/templates/website/natural_stones.html:60
+msgid "Travertine"
+msgstr "Травертин"
+
+#: website/templates/website/natural_stones.html:65
+#: website/templates/website/natural_stones.html:70
+msgid "Cobblestone"
+msgstr "Булыжник"
+
+#: website/templates/website/natural_stones.html:75
+msgid "Application"
+msgstr "Действие"
+
+#: website/templates/website/search.html:6
+#: website/templates/website/search.html:15
+#: website/templates/website/website_base.html:170
+msgid "Search"
+msgstr "Поиск"
+
+#: website/templates/website/search.html:88
+msgid "No Search results here"
+msgstr "Здесь нет результатов поиска"
+
+#: website/templates/website/services.html:16
+msgid "Our Services"
+msgstr "Наши услуги"
+
+#: website/templates/website/services.html:18
+msgid ""
+" \"AGIMPEX<br/>\n"
+"                Everything Materials here\" "
+msgstr " «AGIMPEX<br/> Все материалы здесь» "
+
+#: website/templates/website/services.html:21
+msgid "Order Now"
+msgstr "Заказать сейчас"
+
+#: website/templates/website/services.html:35
+msgid ""
+"\n"
+"                    \"AG IMPEX\" LLC was founded in 2018 with one clear "
+"goal: to become a reliable and long-term partner in the construction sector "
+"in Armenia.\n"
+"                    For more than 7 years, we have been providing the "
+"Armenian market with high-quality, certified construction goods at "
+"competitive prices through both import and wholesale/retail sales, "
+"satisfying the requirements of both large construction companies and "
+"individual customers.\n"
+"                    Starting from 2026, \"AG IMPEX\" LLC is also entering "
+"the market with two new brands: Metals Holding and Prime Stone.\n"
+"                    "
+msgstr ""
+"\n"
+"                    ООО «ЭЙДЖИ ИМПЭКС» было основано в 2018 году с одной "
+"четкой целью: стать надежным и долгосрочным партнером в строительном секторе "
+"Армении.\n"
+"                    Уже более 7 лет мы обеспечиваем армянский рынок "
+"высококачественными сертифицированными строительными товарами по выгодным "
+"ценам посредством импорта, а также оптовых и розничных продаж, \n"
+"                    удовлетворяя потребности как крупных строительных "
+"компаний, так и частных клиентов.\n"
+"                    Начиная с 2026 года, ООО «ЭЙДЖИ ИМПЭКС» также выходит на "
+"рынок с двумя новыми брендами: Metals Holding и Prime Stone.\n"
+"                    "
+
+#: website/templates/website/services.html:41
+msgid "Read more"
+msgstr "Подробнее"
+
+#: website/templates/website/services.html:57
+msgid "Delivery"
+msgstr "Доставка"
+
+#: website/templates/website/services.html:59
+msgid ""
+"\n"
+"                    Expanding the field of activity, we also offer a "
+"delivery service.\n"
+"                    It includes the following: cargo loading, "
+"transportation, handling.\n"
+"                    "
+msgstr ""
+"\n"
+"                    Расширяя сферу деятельности, мы также предлагаем услугу "
+"доставки.\n"
+"                    Она включает следующее: погрузка, транспортировка, "
+"разгрузка.\n"
+"                    "
+
+#: website/templates/website/services.html:67
+msgid "AG IMPEX Truck Delivery"
+msgstr "Доставка грузовиками AG IMPEX"
+
+#: website/templates/website/services.html:74
+msgid "Transport"
+msgstr "Транспорт"
+
+#: website/templates/website/services.html:75
+msgid "AG IMPEX Trucking services"
+msgstr "Услуги грузоперевозок AG IMPEX"
+
+#: website/templates/website/services.html:79
+msgid "Trucking"
+msgstr "Грузоперевозки"
+
+#: website/templates/website/services.html:81
+msgid ""
+"\n"
+"                    In order to ensure the most comfort of our partners and "
+"the high quality\n"
+"                    of cargo transportation, we replenish the range of "
+"existing vehicles and\n"
+"                    have different types of trucks, bitumen trucks, etc.\n"
+"                    "
+msgstr ""
+"\n"
+"                    Для обеспечения максимального комфорта наших партнеров и "
+"высокого качества\n"
+"                    перевозки грузов мы обновляем парк транспортных средств "
+"и\n"
+"                    имеем различные типы грузовиков, битумовозов и т.д.\n"
+"                    "
+
+#: website/templates/website/services.html:117
+msgid "Import and Sale of Construction Materials"
+msgstr "Импорт и продажа строительных материалов"
+
+#: website/templates/website/services.html:129
+msgid "Bitumen Transporter"
+msgstr "Битумовоз"
+
+#: website/templates/website/website_base.html:75
+msgid "Loading..."
+msgstr "Загрузка..."
+
+#: website/templates/website/website_base.html:84
+msgid "  \"Working hours – 09:00 to 18:00, Mon–Sat\" "
+msgstr "  «Часы работы – 09:00 до 18:00, Пн–Сб» "
+
+#: website/templates/website/website_base.html:179
+msgid "Catalogs"
+msgstr "Каталоги"
+
+#: website/templates/website/website_base.html:208
+msgid "Login/Sign in"
+msgstr "Вход/Авторизация"
+
+#: website/templates/website/website_base.html:226
+msgid "Favourites"
+msgstr "Избранное"
+
+#: website/templates/website/website_base.html:250
+#: website/templates/website/website_base.html:286
+msgid "SPECIAL OFFER"
+msgstr "СПЕЦПРЕДЛОЖЕНИЕ"
+
+#: website/templates/website/website_base.html:285
+msgid "Quick Links"
+msgstr "Быстрые ссылки"
+
+#: website/templates/website/website_base.html:338
+msgid "Yerevan, Davit Anhaght 23/10 floor 5 "
+msgstr ": Ереван, Давит Аньахт 23/10, 5 этаж"
+
+#~ msgid "Limestone"
+#~ msgstr "Известняк"
+
+#~ msgid "Quartz"
+#~ msgstr "Кварц"
+
+#~ msgid "Update Category"
+#~ msgstr "Обновить категорию"
+
+#~ msgid "Cancel"
+#~ msgstr "Отмена"
+
+#~ msgid "UP TO 25"
+#~ msgstr "UP TO 25"
+
+#, python-format
+#~ msgid "UP TO 25%%"
+#~ msgstr "UP TO 25"
+
+#~ msgid "Together towards one goal"
+#~ msgstr "Вместе к одной цели"
+
+#~ msgid "Everything on One place"
+#~ msgstr "Всё в одном месте"
+
+#~ msgid "Directly from manufacturers"
+#~ msgstr "Напрямую от производителей"
+
+#~ msgid "Wide range / Large variety"
+#~ msgstr "Широкий ассортимент / Большой выбор"
+
+#~ msgid "Contact us"
+#~ msgstr "Связаться с нами"

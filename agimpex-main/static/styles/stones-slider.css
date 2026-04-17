@@ -1,0 +1,162 @@
+
+
+.section-natural-stones-slider,
+.section-construction-products-slider {
+    margin-block: 40px;
+    /* border: 1px solid red; */
+}
+
+.stones-slider-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 4px;
+    box-sizing: border-box;
+    /* border: 1px solid blue; */
+}
+
+.stones-slider{
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+.stones-slider2 {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+/* APPLY TO BOTH SLIDERS */
+.stones-slider.slick-initialized .slick-list,
+.stones-slider2.slick-initialized .slick-list {
+    margin: 0 -6px;
+}
+
+.stones-slider .slick-slide,
+.stones-slider2 .slick-slide {
+    padding: 0 6px;
+    height: auto;
+}
+
+.stones-slider .slick-slide > div,
+.stones-slider2 .slick-slide > div,
+.stones-slider .slick-slide .index_product-item--stone,
+.stones-slider2 .slick-slide .index_product-item--stone {
+    height: 100%;
+}
+
+
+/* .stones-slider.slick-initialized .slick-list {
+    margin: 0 -6px;
+}
+
+.stones-slider .slick-slide {
+    padding: 0 6px;
+    height: auto;
+}
+
+.stones-slider .slick-slide > div,
+.stones-slider .slick-slide .index_product-item--stone {
+    height: 100%;
+} */
+
+/* Custom chevron arrows */
+.stones-slider-arrow {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--pry-color, #003151);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 2;
+}
+
+.stones-slider-arrow:hover {
+    opacity: 0.75;
+}
+
+.stones-slider-arrow:focus-visible {
+    outline: 2px solid var(--pry-color, #003151);
+    outline-offset: 2px;
+}
+
+.stones-slider-arrow span {
+    display: block;
+    width: 12px;
+    height: 12px;
+    border-right: 3px solid currentColor;
+    border-bottom: 3px solid currentColor;
+    transform: rotate(135deg);
+    margin-left: 4px;
+}
+
+.stones-slider-arrow--next span {
+    transform: rotate(-45deg);
+    margin-left: 0;
+    margin-right: 4px;
+}
+
+@media screen and (max-width: 640px) {
+    .stones-slider-arrow {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Figma: no heart on stone strip */
+/* .section-natural-stones-slider .index_product-item--stone .wishlist-btn {
+    display: none;
+} */
+
+.section-natural-stones-slider .index_product-item--stone {
+    max-width: none;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.section-natural-stones-slider .index_product-item--stone .product-card,
+.section-construction-products-slider .index_product-item--stone .product-card {
+    position: relative;
+    border: none;
+    border-radius: 10px 10px 0 0;
+    box-shadow: none;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    background: #fff;
+}
+
+.section-natural-stones-slider .product-image-link,
+.section-construction-products-slider .product-image-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.section-natural-stones-slider .index_product-item--stone .product-image,
+.section-construction-products-slider .index_product-item--stone .product-image  {
+    width: 100%;
+    height: 100%;
+}
+
+.section-natural-stones-slider .index_product-item--stone .product-image img,
+.section-construction-products-slider .index_product-item--stone .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+

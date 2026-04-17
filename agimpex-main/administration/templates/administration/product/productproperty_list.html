@@ -1,0 +1,64 @@
+{% extends "administration/admin_base.html" %}
+{% load static %}
+{% block title %} Admin: Product Property {% endblock %}
+{% block styles %}
+<link type="text/css" href="{% static 'styles/table.css' %}" rel="stylesheet" />
+{% endblock %}
+
+{% block content %}
+
+   <div class="table_container"></div>
+        <div class="table-wrapper">
+            <div class="title_container">
+                <h2 class="table-title">Product Property</h2>
+                <a href="{% url 'administration:create_product_property' %}">
+                    <button class="create-btn">
+                        <span class="icon"><img src="{% static 'img/add_circle.svg' %}" /></span>
+                        Create Property
+                    </button>
+                </a>
+            </div>
+            
+            <table class="modern-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Product</th>
+                        <th colspan="2">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for property in product_property %}
+                    <tr>
+                        <td data-label="Name">{{ property.name }}</td>
+                        <td data-label="Product">{{ property.product.name }}</td>
+                        
+                        <td data-label="Action">
+
+                            <a href="{% comment %}{% url 'administration:edit_unit_of_measure' unit.id %} {% endcomment %}">
+                                <img src="{% static 'img/edit.svg' %}" />
+                            </a>
+
+                          <form action="{% comment %}{% url 'administration:delete_unit_of_measure' unit.id %}{% endcomment %}" method="post" style="display:inline;">
+                            {% csrf_token %}
+                            <button type="submit" 
+                                    onclick="return confirm('Are you sure you want to delete')" 
+                                    style="background: none; border: none; padding: 0; cursor: pointer;"
+                                    title="Delete Unit">
+                                <img src="{% static 'img/delete.svg' %}" alt="Delete"/>
+                            </button>
+                        </form>
+
+                        </td>
+                    </tr>
+                    {% empty %}
+                    <tr >
+                        <td colspan="2"><span class="status status-inactive">There are no product properties here</span></td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+{% endblock %}
