@@ -25,7 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-9m8e4eix7t+(@f59vy1w7kfy&i4k@+!2hltqjjjg5#chh+z$#0'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = ['*']
 CSRF_TRUSTED_ORIGINS = ['https://*.vercel.app']
@@ -62,6 +62,7 @@ MIDDLEWARE = [
 
 ROOT_URLCONF = 'agimpex.urls'
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+WHITENOISE_MANIFEST_STRICT = False
 
 TEMPLATES = [
     {
